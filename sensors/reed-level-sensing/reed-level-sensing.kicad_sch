@@ -2493,16 +2493,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 97.79) (xy 57.15 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4aa11b4b-b139-4518-834a-deaf7021bb28")
-	)
-	(wire
-		(pts
 			(xy 151.13 95.25) (xy 151.13 99.06)
 		)
 		(stroke
@@ -2630,16 +2620,6 @@
 			(type default)
 		)
 		(uuid "71462cf9-42a6-4b5f-8e0b-69bcabb134f2")
-	)
-	(wire
-		(pts
-			(xy 55.88 92.71) (xy 57.15 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71dc49ac-b6a5-4ee0-9cbf-47ea012f583e")
 	)
 	(wire
 		(pts
@@ -3091,7 +3071,7 @@
 	)
 	(global_label "SCL"
 		(shape input)
-		(at 57.15 97.79 0)
+		(at 55.88 92.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3101,7 +3081,7 @@
 		)
 		(uuid "7c62de37-35f9-406b-8ed9-f233879c9c04")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.6428 97.79 0)
+			(at 62.3728 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3211,7 +3191,7 @@
 	)
 	(global_label "SDA"
 		(shape input)
-		(at 57.15 92.71 0)
+		(at 55.88 97.79 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3221,7 +3201,7 @@
 		)
 		(uuid "f5e7addb-e053-4925-9be1-6e8e9cac394c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.7033 92.71 0)
+			(at 62.4333 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3255,7 +3235,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "LCM_CONN"
 			(at 39.37 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3265,7 +3245,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_Nano-Fit_105313-xx04_1x04_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_Molex:Molex_Nano-Fit_105309-xx04_1x04_P2.50mm_Vertical"
 			(at 39.37 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4002,7 +3982,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 			(at 82.55 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4569,7 +4549,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x05_Counter_Clockwise"
+		(property "Value" "REED_NET_CONN"
 			(at 180.34 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
