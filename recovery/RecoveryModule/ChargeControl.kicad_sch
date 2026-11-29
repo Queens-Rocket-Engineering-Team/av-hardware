@@ -5769,6 +5769,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C21190"
+			(at 105.41 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6761c073-4753-4318-969b-3436c5716158")
 		)

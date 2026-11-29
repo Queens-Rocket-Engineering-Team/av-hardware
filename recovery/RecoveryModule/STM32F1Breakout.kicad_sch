@@ -11336,7 +11336,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C2843785"
+		(property "JLCPCB" "C12624"
 			(at 248.92 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -14145,7 +14145,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32F103C8T6"
+		(property "Value" "STM32F103CBT6"
 			(at 189.738 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15966,6 +15966,17 @@
 			)
 		)
 		(property "JLCPCB" ""
+			(at 114.3 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey" " 493-2203-2-ND"
 			(at 114.3 62.23 0)
 			(hide yes)
 			(show_name no)

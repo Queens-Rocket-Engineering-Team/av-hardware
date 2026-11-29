@@ -9118,7 +9118,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C4190"
+		(property "JLCPCB" "C25803"
 			(at 307.34 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -11969,6 +11969,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C3235556"
+			(at 113.03 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "14a8f53d-6beb-4bd1-9172-569406efab5a")
 		)
@@ -12909,7 +12920,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23138"
+		(property "JLCPCB" ""
 			(at 382.27 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14457,7 +14468,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
 			(at 297.18 196.342 90)
 			(hide yes)
 			(show_name no)
@@ -14490,7 +14501,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C4190"
+		(property "JLCPCB" "C422888"
 			(at 297.18 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -14883,7 +14894,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23138"
+		(property "JLCPCB" ""
 			(at 346.71 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -15009,7 +15020,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5k"
+		(property "Value" "4.7k"
 			(at 317.5 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15053,7 +15064,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C4190"
+		(property "JLCPCB" "C23162"
 			(at 316.23 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -16750,7 +16761,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 77.47 145.288 90)
 			(hide yes)
 			(show_name no)
@@ -17136,7 +17147,7 @@
 				)
 			)
 		)
-		(property "Digikey" "  493-2203-2-ND "
+		(property "Digikey" " 493-2203-2-ND"
 			(at 118.11 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -17299,7 +17310,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 79.502 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -17752,7 +17763,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23138"
+		(property "JLCPCB" ""
 			(at 328.93 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -18264,7 +18275,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C23138"
+		(property "JLCPCB" ""
 			(at 364.49 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -18914,7 +18925,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 85.09 48.768 90)
 			(hide yes)
 			(show_name no)
