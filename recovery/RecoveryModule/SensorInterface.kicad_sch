@@ -2555,7 +2555,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "- I2C0 @ 400KHz\n	- I2C address 0x5C\n- 260-1260hPa range (33,000ft max)\n- Interrupt is active-high"
+	(text "- I2C2 @ 100KHz\n	- I2C address 0x5C\n- 260-1260hPa range (33,000ft max)\n- Interrupt is active-high"
 		(exclude_from_sim no)
 		(at 20.066 87.63 0)
 		(effects
@@ -2596,7 +2596,7 @@
 		)
 		(uuid "7fb80d23-10ca-4b8d-8fdc-cc6a95c4faf8")
 	)
-	(text "- I2C0 @ 400KHz\n	- I2C address 0x6A\n- ±32g accelerometer\n- ±4000dps gyroscope\n- Interrupt is active-high"
+	(text "- I2C1 @ 1MHz\n	- I2C address 0x6A\n- ±32g accelerometer\n- ±4000dps gyroscope\n- Interrupt is active-high"
 		(exclude_from_sim no)
 		(at 22.86 29.21 0)
 		(effects
@@ -2703,12 +2703,6 @@
 		(uuid "4d6c38e1-abc7-4949-90c6-9c7444254a2a")
 	)
 	(junction
-		(at 152.4 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4df2739d-054a-446a-9373-7fdf5f246074")
-	)
-	(junction
 		(at 170.18 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2731,12 +2725,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6eb443ac-0b4c-472d-90d1-c73961a28426")
-	)
-	(junction
-		(at 152.4 166.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7294c9d4-def1-402e-9361-7eb66b196775")
 	)
 	(junction
 		(at 115.57 86.36)
@@ -2847,12 +2835,6 @@
 		(uuid "f7d6f1e8-076b-40be-9908-8beaf917911d")
 	)
 	(junction
-		(at 146.05 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f88b1f80-de4d-481b-a6d1-e29512bb051b")
-	)
-	(junction
 		(at 125.73 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2892,23 +2874,13 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 166.37) (xy 154.94 166.37)
+			(xy 118.11 166.37) (xy 154.94 166.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0c81eb4e-cf78-4511-b930-d824e0f0988f")
-	)
-	(wire
-		(pts
-			(xy 115.57 171.45) (xy 146.05 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11a0ff3e-adce-47dc-955e-43e9c87696e1")
 	)
 	(wire
 		(pts
@@ -2979,16 +2951,6 @@
 			(type default)
 		)
 		(uuid "1d9c411f-3077-4c11-8b81-321ac1d0dd93")
-	)
-	(wire
-		(pts
-			(xy 118.11 166.37) (xy 152.4 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fc86b20-3f6e-4767-8bb9-ee0a907f6a69")
 	)
 	(wire
 		(pts
@@ -3182,7 +3144,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 171.45) (xy 154.94 171.45)
+			(xy 115.57 171.45) (xy 154.94 171.45)
 		)
 		(stroke
 			(width 0)
@@ -3319,16 +3281,6 @@
 			(type default)
 		)
 		(uuid "6574f327-96ce-4099-87cb-9f51b13db4e6")
-	)
-	(wire
-		(pts
-			(xy 152.4 163.83) (xy 152.4 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "679a86ee-b8f5-459c-8155-4a647c784112")
 	)
 	(wire
 		(pts
@@ -3472,16 +3424,6 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 154.94) (xy 152.4 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ec69203-1711-413b-b684-8dc7c7688e56")
-	)
-	(wire
-		(pts
 			(xy 170.18 48.26) (xy 170.18 46.99)
 		)
 		(stroke
@@ -3539,16 +3481,6 @@
 			(type default)
 		)
 		(uuid "8df8b15a-b206-4e28-8f85-38035bac9fa8")
-	)
-	(wire
-		(pts
-			(xy 146.05 154.94) (xy 152.4 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "916f1c70-df7a-4a15-9a0e-27f1df568500")
 	)
 	(wire
 		(pts
@@ -3862,16 +3794,6 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 153.67) (xy 152.4 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbd7983c-139c-4a66-9a41-7954720c594d")
-	)
-	(wire
-		(pts
 			(xy 81.28 96.52) (xy 81.28 99.06)
 		)
 		(stroke
@@ -3909,16 +3831,6 @@
 			(type default)
 		)
 		(uuid "e529f100-6e04-48c1-8cec-a0f962bd6bb0")
-	)
-	(wire
-		(pts
-			(xy 146.05 154.94) (xy 146.05 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e579f5e9-1b57-449a-9e18-cd2c00808d38")
 	)
 	(wire
 		(pts
@@ -3992,16 +3904,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 163.83) (xy 146.05 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fabc7e25-6011-4ad9-b59f-486ac11bdf6b")
-	)
-	(wire
-		(pts
 			(xy 181.61 38.1) (xy 181.61 39.37)
 		)
 		(stroke
@@ -4030,7 +3932,7 @@
 		)
 		(uuid "fe44cebe-bbee-4d6c-880e-518b73ce77c6")
 	)
-	(hierarchical_label "I2C1_SDA"
+	(hierarchical_label "I2C2_SDA"
 		(shape bidirectional)
 		(at 80.01 102.87 180)
 		(effects
@@ -4085,7 +3987,7 @@
 		)
 		(uuid "8d62f69a-40bd-4159-b691-469e90b9f003")
 	)
-	(hierarchical_label "I2C1_SCL"
+	(hierarchical_label "I2C2_SCL"
 		(shape input)
 		(at 80.01 99.06 180)
 		(effects
@@ -4557,98 +4459,6 @@
 			(project "RecoveryModule"
 				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/4e8b7de7-a1e2-4c06-a701-24e6f3262c10"
 					(reference "U12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 152.4 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "30e77446-c18d-444a-81f6-06068f070a26")
-		(property "Reference" "R19"
-			(at 153.67 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k2"
-			(at 153.67 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 150.622 160.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 152.4 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C4190"
-			(at 152.4 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "31e8005a-2f5e-4668-b6f6-eb0090cac5d6")
-		)
-		(pin "2"
-			(uuid "19ef9b5c-235f-43a1-89e4-5da13d085a63")
-		)
-		(instances
-			(project "RecoveryModule"
-				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/4e8b7de7-a1e2-4c06-a701-24e6f3262c10"
-					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -5159,84 +4969,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 152.4 153.67 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "73584c66-eae0-4541-92d6-72c4f985d809")
-		(property "Reference" "#PWR030"
-			(at 152.4 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 152.4 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.4 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 152.4 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a0fe5058-8dd6-4290-a77a-51494825c20a")
-		)
-		(instances
-			(project "RecoveryModule"
-				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/4e8b7de7-a1e2-4c06-a701-24e6f3262c10"
-					(reference "#PWR030")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 181.61 43.18 0)
 		(mirror y)
@@ -5589,98 +5321,6 @@
 			(project "RecoveryModule"
 				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/4e8b7de7-a1e2-4c06-a701-24e6f3262c10"
 					(reference "C23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 146.05 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8aaa0f15-4f3a-41c6-b736-1b02c0d31771")
-		(property "Reference" "R18"
-			(at 147.32 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k2"
-			(at 147.32 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 144.272 160.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 146.05 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 146.05 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C4190"
-			(at 146.05 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4480da26-3799-4975-9b05-16a1260a8887")
-		)
-		(pin "2"
-			(uuid "6fe4a256-ae61-451c-8b44-736c46e32023")
-		)
-		(instances
-			(project "RecoveryModule"
-				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/4e8b7de7-a1e2-4c06-a701-24e6f3262c10"
-					(reference "R18")
 					(unit 1)
 				)
 			)
