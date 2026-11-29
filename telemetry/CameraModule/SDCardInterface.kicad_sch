@@ -391,129 +391,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -2357,6 +2234,32 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 24.13 50.546)
+		(end 279.654 152.4)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ae09654a-0419-4db7-93d3-33b2522256f9")
+	)
+	(text "SD Card Interface\n"
+		(exclude_from_sim no)
+		(at 32.512 49.022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "5f63adf0-af13-452d-9105-71b1b90958bd")
+	)
 	(junction
 		(at 137.16 92.71)
 		(diameter 0)
@@ -2454,12 +2357,6 @@
 		(uuid "7bca7410-edbc-47f9-9793-5738e9f3eb92")
 	)
 	(junction
-		(at 100.33 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "93aa4d25-17f6-444a-8a76-29ebe2fe2686")
-	)
-	(junction
 		(at 142.24 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2536,16 +2433,6 @@
 			(type default)
 		)
 		(uuid "05f9be2b-2e35-49e3-851e-8727c9736395")
-	)
-	(wire
-		(pts
-			(xy 91.44 77.47) (xy 100.33 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07ff8278-df46-4f7c-b8cf-39874f053010")
 	)
 	(wire
 		(pts
@@ -2709,7 +2596,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 92.71) (xy 195.58 133.35)
+			(xy 194.31 92.71) (xy 194.31 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2729,7 +2616,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 77.47) (xy 109.22 77.47)
+			(xy 91.44 77.47) (xy 109.22 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2909,7 +2796,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 85.09) (xy 83.82 85.09)
+			(xy 67.31 85.09) (xy 71.12 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2939,7 +2826,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 133.35) (xy 180.34 133.35)
+			(xy 194.31 133.35) (xy 180.34 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2996,6 +2883,16 @@
 			(type default)
 		)
 		(uuid "b3e86b07-24c4-4a2a-80fd-afe13af0940f")
+	)
+	(wire
+		(pts
+			(xy 78.74 85.09) (xy 83.82 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b57421eb-a7bf-464d-bc09-c964821c2479")
 	)
 	(wire
 		(pts
@@ -3076,16 +2973,6 @@
 			(type default)
 		)
 		(uuid "ce1e53c5-0997-4736-9586-a82cbe6da8eb")
-	)
-	(wire
-		(pts
-			(xy 194.31 92.71) (xy 195.58 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d44bb3db-50bc-4cb3-865a-4aedae0f650b")
 	)
 	(wire
 		(pts
@@ -3485,6 +3372,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 74.93 85.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0f138d00-d6cc-4245-b045-a5618626994c")
+		(property "Reference" "R28"
+			(at 74.93 80.01 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 74.93 82.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 74.93 86.868 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 74.93 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1ed3f45b-8e96-4f49-9628-ff76a7cd6c3d")
+		)
+		(pin "1"
+			(uuid "53cd7897-712a-496f-afe2-964f160b892c")
+		)
+		(instances
+			(project "CameraModule"
+				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/b3125fd4-ac3c-48d9-a74e-594cfc3ae95d"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 137.16 99.06 270)
 		(unit 1)
@@ -3836,85 +3802,6 @@
 			(project "CameraModule"
 				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/b3125fd4-ac3c-48d9-a74e-594cfc3ae95d"
 					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 100.33 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3afb5c9c-1b64-4ff3-96f8-f1e95a5ae3be")
-		(property "Reference" "TP6"
-			(at 102.87 72.8979 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "3.3V_SD_TP"
-			(at 102.87 75.4379 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm"
-			(at 105.41 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 105.41 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 100.33 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ca3cdc11-7536-4826-91e9-f03d362a9908")
-		)
-		(instances
-			(project "CameraModule"
-				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/b3125fd4-ac3c-48d9-a74e-594cfc3ae95d"
-					(reference "TP6")
 					(unit 1)
 				)
 			)

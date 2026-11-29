@@ -2738,7 +2738,7 @@
 	)
 	(rectangle
 		(start 160.02 102.87)
-		(end 261.62 143.51)
+		(end 279.146 143.51)
 		(stroke
 			(width 0)
 			(type solid)
@@ -2895,6 +2895,12 @@
 		(uuid "16e697c6-6f01-49d0-969c-2d9950b272b9")
 	)
 	(junction
+		(at 251.46 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31b98ff8-8aa4-4ccc-9f66-a465bfa5b234")
+	)
+	(junction
 		(at 107.95 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2949,7 +2955,7 @@
 		(uuid "5b99b38d-3e12-4d12-8b23-20f1ecb033d8")
 	)
 	(junction
-		(at 246.38 134.62)
+		(at 269.24 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5c1c5674-590e-40ff-a15a-cf0bc39a66e1")
@@ -2971,6 +2977,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71b647c0-2818-456f-9367-7fabc3e192a1")
+	)
+	(junction
+		(at 251.46 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "88e080b9-8f2d-4159-be57-fec7e8c0dd5e")
 	)
 	(junction
 		(at 83.82 129.54)
@@ -3135,6 +3147,16 @@
 			(type default)
 		)
 		(uuid "0adcdaf6-f1b8-47ff-bf45-25b3640cd1bf")
+	)
+	(wire
+		(pts
+			(xy 251.46 132.08) (xy 251.46 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b8e4828-c323-423c-a055-8ba04656860b")
 	)
 	(wire
 		(pts
@@ -3308,6 +3330,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 114.3) (xy 251.46 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4100a271-cf06-43f8-a4c1-64bb7805b68a")
+	)
+	(wire
+		(pts
 			(xy 135.89 67.31) (xy 124.46 67.31)
 		)
 		(stroke
@@ -3438,6 +3470,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 111.76) (xy 251.46 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75ac9fc4-80ca-453e-a305-164135adde91")
+	)
+	(wire
+		(pts
 			(xy 104.14 114.3) (xy 135.89 114.3)
 		)
 		(stroke
@@ -3465,6 +3507,16 @@
 			(type default)
 		)
 		(uuid "79297d47-298d-4dbb-877e-e414c42f7332")
+	)
+	(wire
+		(pts
+			(xy 251.46 134.62) (xy 269.24 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b157f33-ca21-41e4-a420-b3f9617a6f24")
 	)
 	(wire
 		(pts
@@ -3578,7 +3630,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 128.27) (xy 246.38 134.62)
+			(xy 269.24 128.27) (xy 269.24 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3688,7 +3740,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 134.62) (xy 246.38 135.89)
+			(xy 269.24 134.62) (xy 269.24 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3728,7 +3780,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 134.62) (xy 246.38 134.62)
+			(xy 226.06 134.62) (xy 251.46 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3871,6 +3923,85 @@
 			(justify right)
 		)
 		(uuid "600726fe-1ece-4488-a522-733d8d4c12ca")
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 251.46 114.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "066d0843-716b-4b93-89bb-106f6f4246e2")
+		(property "Reference" "#PWR038"
+			(at 247.65 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V_SD"
+			(at 255.27 114.2999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 251.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ec05954-b41b-4b0d-be6a-0b447403cbf7")
+		)
+		(instances
+			(project "CameraModule"
+				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/4a1dfd1b-b903-4721-9f7b-d6ee82e540b2"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Regulator_Linear:TLV75733PDBV")
@@ -4599,6 +4730,85 @@
 			(project "CameraModule"
 				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/4a1dfd1b-b903-4721-9f7b-d6ee82e540b2"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 251.46 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e546629-c128-491f-b004-0352c0567349")
+		(property "Reference" "TP6"
+			(at 254 107.1879 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "3.3V_SD_TP"
+			(at 254 109.7279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_DPDT_Schrack-RT2-FormC_RM5mm"
+			(at 256.54 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 251.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9870840-0544-4f7c-b4ec-8eea74e2bc1c")
+		)
+		(instances
+			(project "CameraModule"
+				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/4a1dfd1b-b903-4721-9f7b-d6ee82e540b2"
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -5678,6 +5888,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 251.46 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b119f352-349d-4007-b75e-883576a03a08")
+		(property "Reference" "R29"
+			(at 254 119.3799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "150"
+			(at 254 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 249.682 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 251.46 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a0fdb16a-323c-4251-bed5-2c48ec7d208b")
+		)
+		(pin "1"
+			(uuid "205da7f4-f2a7-4b14-b96c-a4ab51ac39bb")
+		)
+		(instances
+			(project "CameraModule"
+				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/4a1dfd1b-b903-4721-9f7b-d6ee82e540b2"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 219.71 73.66 180)
 		(unit 1)
@@ -5830,6 +6122,99 @@
 			(project "CameraModule"
 				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/4a1dfd1b-b903-4721-9f7b-d6ee82e540b2"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 251.46 128.27 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bb5be838-e0a2-44ed-868d-d9b9d9de8f77")
+		(property "Reference" "D12"
+			(at 255.27 128.5874 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "3.3VSD_LED"
+			(at 255.27 131.1274 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_Cree-XHP50_3V_HighDensity"
+			(at 251.46 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 251.46 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 251.46 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "340ffd3e-7a66-41f3-a7cb-88908b208e62")
+		)
+		(pin "1"
+			(uuid "ebffa5d9-9107-431d-9231-ae341320ca2a")
+		)
+		(instances
+			(project "CameraModule"
+				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/4a1dfd1b-b903-4721-9f7b-d6ee82e540b2"
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -6076,7 +6461,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 246.38 128.27 0)
+		(at 269.24 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6086,7 +6471,7 @@
 		(dnp no)
 		(uuid "c66793f9-b11c-4d05-a9f7-c70645aa8cfd")
 		(property "Reference" "TP5"
-			(at 248.158 124.968 0)
+			(at 270.764 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6097,7 +6482,7 @@
 			)
 		)
 		(property "Value" "TP_GND"
-			(at 248.158 127.508 0)
+			(at 270.764 127.762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6108,7 +6493,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.46 128.27 0)
+			(at 274.32 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6119,7 +6504,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 128.27 0)
+			(at 274.32 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6130,7 +6515,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 246.38 128.27 0)
+			(at 269.24 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7487,7 +7872,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 246.38 135.89 0)
+		(at 269.24 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7498,7 +7883,7 @@
 		(fields_autoplaced yes)
 		(uuid "fab7d984-fd08-4a4a-94ad-0024b1043af1")
 		(property "Reference" "#PWR016"
-			(at 246.38 142.24 0)
+			(at 269.24 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7509,7 +7894,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 246.38 140.97 0)
+			(at 269.24 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7519,7 +7904,7 @@
 			)
 		)
 		(property "Footprint" "SOT-5X3_DRL_TEX"
-			(at 246.38 135.89 0)
+			(at 269.24 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7530,7 +7915,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 135.89 0)
+			(at 269.24 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7541,7 +7926,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 246.38 135.89 0)
+			(at 269.24 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
