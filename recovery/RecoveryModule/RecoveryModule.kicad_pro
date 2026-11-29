@@ -537,7 +537,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "",
+    "bom_export_filename": "..\\..\\manufacturing\\power-pcb\\power-pcb-kicad-bom.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -733,7 +733,7 @@
         "uuid": "f5559905-3d14-4f45-bf0c-f0a694ff610f"
       }
     ],
-    "used_designators": "U18-19,C50,C54-55,R44,R46-47,#PWR30,#PWR74-75,#PWR82",
+    "used_designators": "U1-19,C1-55,BZ1,R1-49,#FLG1-3,D1-18,#PWR1-86,F1,FB1,J1-7,L1,Q1-6,SW1-2,TP1-10,Y1",
     "variants": []
   },
   "sheets": [
