@@ -2772,7 +2772,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal"
+		(property "Footprint" "TerminalBlock_WAGO:TerminalBlock_WAGO_2601-1102_1x02_P3.50mm_Horizontal"
 			(at 232.41 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2861,6 +2861,17 @@
 			)
 		)
 		(property "SOURCE_URL" ""
+			(at 232.41 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C7509568"
 			(at 232.41 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -7074,7 +7085,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43045-0400_2x02_P3.00mm_Horizontal"
+		(property "Footprint" "TerminalBlock_WAGO:TerminalBlock_WAGO_2601-1102_1x02_P3.50mm_Horizontal"
 			(at 133.35 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -7163,6 +7174,17 @@
 			)
 		)
 		(property "SOURCE_URL" ""
+			(at 133.35 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C7509568"
 			(at 133.35 74.93 90)
 			(hide yes)
 			(show_name no)

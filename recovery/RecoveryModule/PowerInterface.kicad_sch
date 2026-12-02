@@ -10578,6 +10578,17 @@
 				)
 			)
 		)
+		(property "JLCPCB" "C14663"
+			(at 317.5 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "20f4987f-5202-408a-9572-167162ff2365")
 		)
@@ -14359,7 +14370,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
 			(at 38.1 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -19972,6 +19983,17 @@
 			)
 		)
 		(property "SOURCE_URL" ""
+			(at 307.34 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C28323"
 			(at 307.34 170.18 0)
 			(hide yes)
 			(show_name no)
