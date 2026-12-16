@@ -6769,6 +6769,18 @@
 		)
 		(uuid "8a59954d-c04f-47bf-9bf2-335ef066b1fe")
 	)
+	(text "using DCMI in 8-bit\n- less memory and SD card bandwidth\n- direct JPEG compatibility"
+		(exclude_from_sim no)
+		(at 256.794 166.624 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "ba6a0b54-5278-4198-a5f8-35011d0e53f5")
+	)
 	(text "CAN Transceiver"
 		(exclude_from_sim no)
 		(at 312.42 96.266 0)
@@ -8770,16 +8782,6 @@
 		)
 		(uuid "2d7a4c3c-4323-410a-85d4-00f03db87be0")
 	)
-	(label "CAN_TX"
-		(at 281.94 118.11 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "30f686c8-72d9-47e4-83f4-d17e54308d8c")
-	)
 	(label "USB_N"
 		(at 252.73 96.52 0)
 		(effects
@@ -8869,16 +8871,6 @@
 			(justify right bottom)
 		)
 		(uuid "8c1aad54-00cf-43e9-9f05-ac0ce5d44130")
-	)
-	(label "CAN_RX"
-		(at 281.94 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "96488e01-b2c7-48c5-962d-7a8af3e1dfb1")
 	)
 	(label "TMP126_MISO"
 		(at 308.61 196.85 180)

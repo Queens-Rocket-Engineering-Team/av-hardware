@@ -2268,6 +2268,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "config. as \nopen drain"
+		(exclude_from_sim no)
+		(at 322.326 155.702 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "3cb7a55a-d42b-4992-836e-00159c4b5ae2")
+	)
 	(text "FPD pass status\nHIGH = healthy"
 		(exclude_from_sim no)
 		(at 339.852 148.59 0)
@@ -2306,9 +2318,9 @@
 		)
 		(uuid "7e9e6e5f-22c9-4b10-a80b-8ded9f1580a7")
 	)
-	(text "set to mode 0\n(ext. osc)"
+	(text "CSI-2 SBC"
 		(exclude_from_sim no)
-		(at 289.56 137.922 0)
+		(at 289.814 138.176 0)
 		(effects
 			(font
 				(size 0.889 0.889)
@@ -2334,7 +2346,7 @@
 	)
 	(text "built-in self test\n"
 		(exclude_from_sim no)
-		(at 303.53 167.894 0)
+		(at 303.53 169.164 0)
 		(effects
 			(font
 				(size 0.889 0.889)
@@ -2469,12 +2481,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29b443ca-1302-4d25-8346-ba6b5343e988")
-	)
-	(junction
-		(at 288.29 142.24)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2b02a319-f9c9-45dc-9332-d5a0cbc83d38")
 	)
 	(junction
 		(at 160.02 115.57)
@@ -2657,6 +2663,12 @@
 		(uuid "a0fd75d8-1a69-42ff-9c22-fc0b4a7253ed")
 	)
 	(junction
+		(at 288.29 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4631775-ca49-4573-b3df-437ef7d115e2")
+	)
+	(junction
 		(at 299.72 201.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2747,6 +2759,12 @@
 		(uuid "d6ab5b02-a109-423e-bf4e-1a49a63a6ab2")
 	)
 	(junction
+		(at 278.13 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da0eaa77-dbe3-49b4-a0a6-d28d53ba3e71")
+	)
+	(junction
 		(at 119.38 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2763,12 +2781,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e0c13766-d8ab-4149-8b0e-4bf8f90a5b5d")
-	)
-	(junction
-		(at 278.13 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e2d1c0b7-4e40-4f87-9488-eff9a7b53680")
 	)
 	(junction
 		(at 149.86 134.62)
@@ -3230,7 +3242,7 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 166.37) (xy 269.24 166.37)
+			(xy 269.24 166.37) (xy 302.26 166.37)
 		)
 		(stroke
 			(width 0)
@@ -3770,16 +3782,6 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 166.37) (xy 274.32 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c8e8cde-12b9-4307-a7ed-1bedb1e2373e")
-	)
-	(wire
-		(pts
 			(xy 177.8 134.62) (xy 177.8 154.94)
 		)
 		(stroke
@@ -4230,16 +4232,6 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 165.1) (xy 302.26 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b43c7ee5-ed39-4554-994e-426863551dbd")
-	)
-	(wire
-		(pts
 			(xy 160.02 157.48) (xy 180.34 157.48)
 		)
 		(stroke
@@ -4290,7 +4282,7 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 142.24) (xy 278.13 142.24)
+			(xy 278.13 142.24) (xy 288.29 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4951,7 +4943,7 @@
 	)
 	(hierarchical_label "DS90_BISTEN"
 		(shape input)
-		(at 302.26 165.1 0)
+		(at 302.26 166.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4971,7 +4963,7 @@
 		)
 		(uuid "c1e0dc7d-1f6b-4051-af92-b296b6995afe")
 	)
-	(hierarchical_label "DS90_SDA"
+	(hierarchical_label "CAM_SDA"
 		(shape input)
 		(at 179.07 186.69 270)
 		(effects
@@ -4993,7 +4985,7 @@
 		)
 		(uuid "f26288e7-a091-4b2a-97be-880f026eac63")
 	)
-	(hierarchical_label "DS90_SCL"
+	(hierarchical_label "CAM_SCL"
 		(shape input)
 		(at 168.91 184.15 270)
 		(effects
@@ -5565,6 +5557,83 @@
 			(project "CameraModule"
 				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/1071520c-e81a-4e02-885c-c213712b35c7"
 					(reference "C39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 278.13 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e72ef2c-b9ef-456a-88d7-aa8947f4f720")
+		(property "Reference" "#PWR049"
+			(at 278.13 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+1.8V"
+			(at 278.13 125.222 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 278.13 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 278.13 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bede93a4-3d0e-4e67-bcd3-41f5861281a9")
+		)
+		(instances
+			(project "CameraModule"
+				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/1071520c-e81a-4e02-885c-c213712b35c7"
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -6989,87 +7058,6 @@
 			(project "CameraModule"
 				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/1071520c-e81a-4e02-885c-c213712b35c7"
 					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 284.48 142.24 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6ed6cf72-b3df-4098-85ec-dd0201cf1948")
-		(property "Reference" "R21"
-			(at 282.702 140.208 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
-			(at 283.718 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 284.48 140.462 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 284.48 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c8c36cf7-ae45-4c80-9063-3fd0dc668356")
-		)
-		(pin "2"
-			(uuid "a6593a83-3dc5-41bb-a03c-1d5b59ef30b0")
-		)
-		(instances
-			(project "CameraModule"
-				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/1071520c-e81a-4e02-885c-c213712b35c7"
-					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -9107,83 +9095,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 278.13 129.54 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d3492b90-e050-4b10-a5b2-11adff8dd56d")
-		(property "Reference" "#PWR047"
-			(at 278.13 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+1.8V"
-			(at 278.13 125.222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 278.13 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 278.13 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 278.13 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1485e77a-e775-43a9-b4a9-d63422554c8a")
-		)
-		(instances
-			(project "CameraModule"
-				(path "/07b5f413-49d3-4304-bf67-3bc410336e45/1071520c-e81a-4e02-885c-c213712b35c7"
-					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 295.91 182.88 90)
 		(unit 1)
@@ -9366,8 +9277,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
-			(at 291.338 142.24 90)
+		(property "Value" "10k"
+			(at 290.322 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9612,7 +9523,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "10u"
 			(at 309.88 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
