@@ -7,7 +7,7 @@
 	(title_block
 		(title "FPD Deserialization")
 		(company "Queen's Rocket Engineering Team")
-		(comment 1 "Contributors:")
+		(comment 1 "Contributors: Jeevan Sanchez")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -2280,6 +2280,20 @@
 		)
 		(uuid "5a6fe8c9-e76b-4915-b32d-f1ef570289f0")
 	)
+	(text "Ferrite Bead Calculations\n"
+		(exclude_from_sim no)
+		(at 40.132 78.486 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1778)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "733a61bb-343a-4225-9d25-24c722f33fcd")
+	)
 	(text "25MHz, 18pF CL, Cstray = 5pF\n\nC = 2(CL - Cstray)\nC = 2(18-5) pF\nC = 26pF\n"
 		(exclude_from_sim no)
 		(at 302.514 179.07 0)
@@ -2303,6 +2317,20 @@
 			(justify left)
 		)
 		(uuid "93d342a8-ffae-43fe-94db-468475bb0944")
+	)
+	(text "designing around a 600 ohm @ 100 MHz, 500mA, 0.34 DCR bead \nLeq = 1.2uH\n\n-- FOR 3.3V BRANCH\n\nfsw_buck for LMR5143 is 500kHz\nCeff =~ 3u for 4.7u cap (C41)\n\nfc = 1/2pi(sqrt(1.2u * 3u)) =~ 84kHz\nwe want fsw_buck >= 5(fc)\n500 >~ 420. we should be good. \n\n-- FOR 1.8V BRANCH\nCeff = ~6u for 10u caps\nfc = 1/2pi(sqrt(1.2u * 6u)) =~ 59kHz\n\n500 >~ 295kHz\n\neventually we should do DCR-based calculations for Vdrop and Ploss\n\nVdrop = Ibr * DCR\nPloss = Ibr^2 * DCR"
+		(exclude_from_sim no)
+		(at 40.132 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1778)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "9918d30b-47fc-469e-86e9-4cb5e37a9f1f")
 	)
 	(text "built-in self test\n"
 		(exclude_from_sim no)
@@ -2809,12 +2837,20 @@
 		(uuid "fd6e951e-3b46-4c42-813c-c2ca604e4202")
 	)
 	(no_connect
+		(at 198.12 168.91)
+		(uuid "16e4e595-37e1-4233-9a1e-fec0c15cf9ed")
+	)
+	(no_connect
 		(at 269.24 130.81)
 		(uuid "1dcecd7e-ddd2-4c4c-ba16-dda66bdb1cea")
 	)
 	(no_connect
 		(at 198.12 156.21)
 		(uuid "401a5f38-9fc1-49e0-9dba-def9bdce68f5")
+	)
+	(no_connect
+		(at 269.24 100.33)
+		(uuid "5afb1402-8474-4e29-9554-59487c2ed1df")
 	)
 	(no_connect
 		(at 198.12 173.99)
@@ -2831,6 +2867,10 @@
 	(no_connect
 		(at 198.12 171.45)
 		(uuid "841d84e6-90b3-4d6d-8bdb-68954c7286fd")
+	)
+	(no_connect
+		(at 269.24 102.87)
+		(uuid "982f481e-13ad-4053-8a8a-dbd520cc61fc")
 	)
 	(no_connect
 		(at 269.24 123.19)
@@ -2937,16 +2977,6 @@
 			(type default)
 		)
 		(uuid "0e9064f6-e732-4e5f-b622-6c6f1813eb26")
-	)
-	(wire
-		(pts
-			(xy 194.31 168.91) (xy 194.31 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f463814-f8e4-4a91-b374-56b9f52ad778")
 	)
 	(wire
 		(pts
@@ -3500,16 +3530,6 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 102.87) (xy 269.24 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "540346b7-2beb-4bb3-9b3d-656bbe7f86d6")
-	)
-	(wire
-		(pts
 			(xy 278.13 176.53) (xy 278.13 175.26)
 		)
 		(stroke
@@ -3750,16 +3770,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 167.64) (xy 180.34 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c175ff3-c716-451e-a596-12685db1a6ee")
-	)
-	(wire
-		(pts
 			(xy 274.32 166.37) (xy 274.32 165.1)
 		)
 		(stroke
@@ -3890,16 +3900,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 168.91) (xy 198.12 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8711c8d0-a6df-42db-8c09-fea6745655da")
-	)
-	(wire
-		(pts
 			(xy 135.89 172.72) (xy 149.86 172.72)
 		)
 		(stroke
@@ -3927,16 +3927,6 @@
 			(type default)
 		)
 		(uuid "8ba5e0ce-269d-465f-89e4-fc65bc5cf39d")
-	)
-	(wire
-		(pts
-			(xy 269.24 100.33) (xy 269.24 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bfaa52c-9ed9-4cf0-a788-644baf9b8379")
 	)
 	(wire
 		(pts
@@ -4871,17 +4861,6 @@
 		)
 		(uuid "22202dd0-58d5-4113-a525-6d7a8c198580")
 	)
-	(hierarchical_label "CSI_CLK1N"
-		(shape input)
-		(at 269.24 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "383b35ff-ae0f-4072-b672-b9d03d2fbf8b")
-	)
 	(hierarchical_label "CSI_D1N"
 		(shape input)
 		(at 269.24 116.84 0)
@@ -4992,17 +4971,6 @@
 		)
 		(uuid "c1e0dc7d-1f6b-4051-af92-b296b6995afe")
 	)
-	(hierarchical_label "CSI_CLK1P"
-		(shape input)
-		(at 269.24 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d35542c0-1413-406a-b49d-ce77ad66c7f5")
-	)
 	(hierarchical_label "DS90_SDA"
 		(shape input)
 		(at 179.07 186.69 270)
@@ -5035,17 +5003,6 @@
 			(justify right)
 		)
 		(uuid "f673f9e2-a748-4757-a877-464c9a31de0c")
-	)
-	(hierarchical_label "OV_FSIN"
-		(shape input)
-		(at 180.34 167.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "fca59ca4-ee5c-489f-a0f8-7f824731d153")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -5114,10 +5071,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "4bc45871-9be4-430a-9378-4b88925812da")
+			(uuid "8e148d07-f3fe-4932-9c52-ba54103ef869")
 		)
 		(pin "1"
-			(uuid "5831552c-9b57-4419-a54f-cf350b1150af")
+			(uuid "b2ed319e-b6a9-46fc-b79c-ca44c9d013af")
 		)
 		(instances
 			(project "CameraModule"
@@ -5149,8 +5106,8 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead"
-			(at 135.89 122.936 90)
+		(property "Value" "BLM18KG601SN1D"
+			(at 139.192 122.682 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5193,10 +5150,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "acb18a4a-59ba-4e5a-a930-7c8e800c0bca")
+			(uuid "2fe2fe1c-1bc9-4072-8fac-7161ae6bf039")
 		)
 		(pin "1"
-			(uuid "6c07c897-f810-41a2-a38e-a74e6c247ce6")
+			(uuid "951a4004-6d73-4c60-8d52-2866fafc5714")
 		)
 		(instances
 			(project "CameraModule"
@@ -5229,7 +5186,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50"
 			(at 82.55 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5273,10 +5230,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "cb6f9090-ad3f-4421-a5fb-52a32e2e3095")
+			(uuid "f9b36e0d-d451-48c2-b241-6e6c561eb3d4")
 		)
 		(pin "2"
-			(uuid "15585527-8de8-4b46-bcdf-9709e97d66f2")
+			(uuid "1679b141-8a56-45f7-8669-9ddb80f43723")
 		)
 		(instances
 			(project "CameraModule"
@@ -5355,10 +5312,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "80385e6d-c3c9-4055-85b5-1941a2489ad0")
+			(uuid "95895de1-4a5c-4900-bba1-2cd806663108")
 		)
 		(pin "1"
-			(uuid "146cab9f-7ce3-4e11-9666-c4b9bd0f838d")
+			(uuid "93ea6798-f83c-4895-99d1-3570589aad34")
 		)
 		(instances
 			(project "CameraModule"
@@ -5437,10 +5394,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "19c31fb2-fc7f-48c3-bf89-480eb92fc424")
+			(uuid "28c000de-da53-4c04-be2d-e98d814a7735")
 		)
 		(pin "1"
-			(uuid "2a566fd5-b061-4731-9971-1b71647a2ef0")
+			(uuid "ae1a063d-2926-4220-9785-1ad83d4ecdbe")
 		)
 		(instances
 			(project "CameraModule"
@@ -5473,7 +5430,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "47n"
 			(at 90.17 134.62 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5517,10 +5474,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "255803c9-d377-4331-9589-6c8ccb5d7451")
+			(uuid "9297ce27-6b9c-412f-aab3-a089c73e9c45")
 		)
 		(pin "2"
-			(uuid "18b08b06-8222-479e-b8c1-f0ec3798f050")
+			(uuid "571c62d3-b8f0-40cd-8107-7ba025debcb7")
 		)
 		(instances
 			(project "CameraModule"
@@ -5599,10 +5556,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "84a91aec-4f87-4bcc-9351-959dde49cd3d")
+			(uuid "c35fa9e3-eb01-427a-a697-761fc8bddaf6")
 		)
 		(pin "1"
-			(uuid "1abe13a0-73b3-4e07-9187-a6d70a56b002")
+			(uuid "912ef67d-cb59-4e0c-bd9c-6d7600b97a20")
 		)
 		(instances
 			(project "CameraModule"
@@ -5681,10 +5638,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "69a820a1-ed57-4f8c-8c8f-01f15001ce24")
+			(uuid "6ae668d3-c536-4ee5-8d34-1f4a73c3ccbd")
 		)
 		(pin "1"
-			(uuid "ef21d5b8-4632-4959-8586-1de22349c58c")
+			(uuid "6c8cca50-a96e-48e4-9708-fd59a567002d")
 		)
 		(instances
 			(project "CameraModule"
@@ -5761,7 +5718,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9f9e3956-6be5-4f4b-aa2d-5cd8c196d6f5")
+			(uuid "bf82e852-9466-4f40-96c1-cb3921a48175")
 		)
 		(instances
 			(project "CameraModule"
@@ -5793,8 +5750,8 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead"
-			(at 135.89 140.716 90)
+		(property "Value" "BLM18KG601SN1D"
+			(at 138.684 140.716 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5837,10 +5794,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "48e36d15-435a-403f-b609-5f8925b83938")
+			(uuid "af015ae5-e504-42a2-9475-5a0c0b264899")
 		)
 		(pin "1"
-			(uuid "36450462-d7ac-4440-8c1f-423db84e04a9")
+			(uuid "5cee31a8-4f90-408d-aff1-94a19a66717a")
 		)
 		(instances
 			(project "CameraModule"
@@ -5916,10 +5873,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "07085f36-d4f4-4ac3-9e5d-bd6d77ee4d93")
+			(uuid "eac676d3-8bc3-4614-93e0-1f4103976e48")
 		)
 		(pin "2"
-			(uuid "26f90ea2-0cae-4833-a9c5-c815ee8d0c09")
+			(uuid "3b768254-4ef3-4462-9d2c-b262314e8fbe")
 		)
 		(instances
 			(project "CameraModule"
@@ -5997,10 +5954,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "b9ac0343-900a-405d-b2a5-4a7be6fddae5")
+			(uuid "6062f55d-1de4-49a4-880a-619fd1efc13e")
 		)
 		(pin "1"
-			(uuid "de02c1f9-5641-4995-b8fa-f4ad56409b15")
+			(uuid "cf74b61a-ddb4-4008-9f83-afb7fac18404")
 		)
 		(instances
 			(project "CameraModule"
@@ -6079,10 +6036,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "07daa90f-9771-4324-aefc-22a934304cda")
+			(uuid "3ce65002-3e26-4f64-b1a5-30863cf5304c")
 		)
 		(pin "1"
-			(uuid "ea250e38-f52f-4a5a-bb11-289bc85d3b12")
+			(uuid "4b589a52-4227-41d2-bfc2-46b0576c0f1f")
 		)
 		(instances
 			(project "CameraModule"
@@ -6161,7 +6118,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "cc61bf78-4f9b-48af-92b6-46dd2a186190")
+			(uuid "fd5b3084-9ec9-4a57-845d-62220b034581")
 		)
 		(instances
 			(project "CameraModule"
@@ -6240,10 +6197,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "19c748a4-4cc1-42a8-b3aa-c97af5aee18d")
+			(uuid "b20d3e63-6092-4473-95f9-12c46a05aeb0")
 		)
 		(pin "1"
-			(uuid "aebc92cb-4d9c-4d06-ab4c-90ff9353e930")
+			(uuid "b9556633-7361-4a3e-95ff-237d91d45c25")
 		)
 		(instances
 			(project "CameraModule"
@@ -6322,10 +6279,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "dc67b67b-488a-4e58-a46d-1895887c636e")
+			(uuid "c30298f9-c513-4e64-bb30-55042bccd1e7")
 		)
 		(pin "1"
-			(uuid "27b98c64-c7a2-4c57-8674-554f644a1d68")
+			(uuid "84a8551f-e417-4d39-a8a1-15ff2bbf4aa7")
 		)
 		(instances
 			(project "CameraModule"
@@ -6403,10 +6360,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "aced15c0-9324-4720-a4ca-5a76e208cf7e")
+			(uuid "791a501a-c512-45c4-9e31-3b6c39b4bda6")
 		)
 		(pin "1"
-			(uuid "486ca2ac-55d5-4e05-91fe-9cfdc0d765b7")
+			(uuid "85adcd8c-7d5a-437f-af94-52c6ca7a9607")
 		)
 		(instances
 			(project "CameraModule"
@@ -6484,10 +6441,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "2f6f2abb-80e2-49f8-ac02-c7840b61bb43")
+			(uuid "bdb51844-88da-4ff6-b954-580c81aa3396")
 		)
 		(pin "1"
-			(uuid "568e2473-af29-4924-8677-e6838bf05683")
+			(uuid "1017ded7-52af-4f14-a9ac-e5e2f7d48746")
 		)
 		(instances
 			(project "CameraModule"
@@ -6565,10 +6522,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b0ecfed3-6c41-41e0-8fe7-4f1674f3daa6")
+			(uuid "4f745b6a-15e7-4b93-b540-b4de2f4acfac")
 		)
 		(pin "2"
-			(uuid "958f0b3d-9c2a-41d4-91bd-ceee1f758dc4")
+			(uuid "f07004d1-a87a-4f09-a7bc-ce53f0ae6468")
 		)
 		(instances
 			(project "CameraModule"
@@ -6646,10 +6603,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "c4f1aef9-3d62-4322-909a-e789e52878eb")
+			(uuid "651702b0-dea6-4763-a499-8af194157688")
 		)
 		(pin "1"
-			(uuid "4d8bf9b1-28c1-4a34-ae85-7657ec9852c1")
+			(uuid "567b6c2a-95fb-48d6-b66a-7ef79815fd22")
 		)
 		(instances
 			(project "CameraModule"
@@ -6728,151 +6685,151 @@
 			)
 		)
 		(pin "41"
-			(uuid "34d00c92-28ba-466a-ac9c-ec5f6ca91430")
+			(uuid "d19031d6-961b-4e2c-9e4e-33a2f2ebad42")
 		)
 		(pin "1"
-			(uuid "24626ff1-e00e-4326-aee2-bd410ea4534e")
+			(uuid "dcd45f7d-ae92-403a-bcb8-aad4da9bd812")
 		)
 		(pin "2"
-			(uuid "570889ad-86dd-49e6-ae5b-b75bb2904bfb")
+			(uuid "1eda38ed-76d4-4363-b1a4-9f90673b114c")
 		)
 		(pin "5"
-			(uuid "e2c8a98e-2e68-41d9-ab1c-b621c821cf36")
+			(uuid "41bc168a-01b5-4ed5-91d7-714b0d79fef8")
 		)
 		(pin "8"
-			(uuid "ddf0b69c-0cf3-4922-a727-c9636f97aae4")
+			(uuid "5ee70c37-1a56-492f-b34c-e1b7acc4feeb")
 		)
 		(pin "3"
-			(uuid "50990fdd-0878-4a91-9a58-1cb648d68c24")
+			(uuid "8a5835c6-93ff-4df7-96b4-2b681ab51f87")
 		)
 		(pin "13"
-			(uuid "0edb2b93-a05e-4ec5-bb75-7dc2c849e35e")
+			(uuid "e70211dd-e057-4538-833e-0704f69b6499")
 		)
 		(pin "14"
-			(uuid "7da6b16d-d4ac-4c16-8913-f910573fa111")
+			(uuid "894868dd-4946-4ba5-95f6-00df2d0967de")
 		)
 		(pin "11"
-			(uuid "adb86775-e769-4eb8-a5c8-aa3067ddc147")
+			(uuid "61dcdef8-b838-4a49-a6be-bfd5f7295460")
 		)
 		(pin "6"
-			(uuid "354ed8fb-b779-40b8-8073-f4603b867c30")
+			(uuid "d759f965-1d37-4af8-931b-6c07071e7a6e")
 		)
 		(pin "4"
-			(uuid "19af9157-9d76-4115-81da-755ebc4f3952")
+			(uuid "6b74057d-38dc-4539-b7c7-ac15aaed9f35")
 		)
 		(pin "12"
-			(uuid "9e400bc0-d4fc-4529-b303-e8c12f206f96")
+			(uuid "df0b5a1d-4404-418f-98c9-a02ea53a948c")
 		)
 		(pin "10"
-			(uuid "dc572289-4157-47a8-a374-86c2504c39df")
+			(uuid "525d4e02-b862-4528-915e-2534cb83ccc9")
 		)
 		(pin "7"
-			(uuid "87336b89-3ee7-44f4-aa28-a3d0469e699a")
+			(uuid "379775a2-f4a4-4ca0-9855-c047e46ee6f2")
 		)
 		(pin "9"
-			(uuid "8e487788-9387-428d-804a-a22a71e71376")
+			(uuid "20d2ab0c-fc8d-4aeb-ae9d-ab318b9c0c5c")
 		)
 		(pin "29"
-			(uuid "f71a9ca6-8a2b-4f07-b88d-896e525c3e7e")
+			(uuid "e259dd54-297d-4be5-b20b-f62944b17c28")
 		)
 		(pin "19"
-			(uuid "bf6c9864-9a96-41fd-98e2-a8e2c6ee0d08")
+			(uuid "536063de-226f-40e6-a66c-0962631a6e58")
 		)
 		(pin "23"
-			(uuid "ebefd3b6-eafe-449b-9203-94b484becad7")
+			(uuid "8410cf80-0151-46c1-83fb-89def745bcc3")
 		)
 		(pin "27"
-			(uuid "b1a0dc71-2544-4bbd-8aa9-d5b1746e755a")
+			(uuid "96a7b892-445a-4b22-a46a-22fe0775de9a")
 		)
 		(pin "28"
-			(uuid "06366627-caad-4743-8d62-5fdfb7ec55e9")
+			(uuid "16a4cd54-cd04-4ec9-bb3d-d353b4f7c237")
 		)
 		(pin "30"
-			(uuid "5cef9419-76d6-44bb-84f9-550da37bd461")
+			(uuid "ea1919c4-2547-41bf-ae63-fac8a6fefbf6")
 		)
 		(pin "21"
-			(uuid "91767bd5-3a82-4784-845d-2a9347ebfbc9")
+			(uuid "b5df181d-0cfb-4312-8e51-63a58b2ff7d7")
 		)
 		(pin "26"
-			(uuid "3378e38d-49e3-4af0-80b2-bb9c4e2254d4")
+			(uuid "afd87e53-8431-487c-89f0-d2994c747a99")
 		)
 		(pin "18"
-			(uuid "5095ed1c-ca03-4dbf-aead-16be7290c429")
+			(uuid "e5d1bff3-75a2-4e04-bf94-bc9562b3c019")
 		)
 		(pin "24"
-			(uuid "67717baa-b92b-4779-b1df-dc84d0c6bdb6")
+			(uuid "1b000839-32b3-4622-b172-a8fb651bdb35")
 		)
 		(pin "15"
-			(uuid "c034f57c-cfbb-42f5-9b10-a887775bcbef")
+			(uuid "548005e1-260b-46c0-9d24-391e795203e4")
 		)
 		(pin "17"
-			(uuid "a6f250dc-8b7d-499d-b5db-da60e1f2123b")
+			(uuid "d585b183-62aa-4793-b9c7-e09639e81fc7")
 		)
 		(pin "22"
-			(uuid "1f701d78-4ee1-4d33-849e-9fe4ec3c4d84")
+			(uuid "5eef49d4-e116-4fff-9cae-3c0e8ade7b29")
 		)
 		(pin "25"
-			(uuid "03544ed4-c6b6-4558-af45-abb6510149dd")
+			(uuid "2173c5dd-7903-4cb2-9cd3-79db7bc0f31d")
 		)
 		(pin "20"
-			(uuid "b3e7d70d-3fd1-4057-896a-328c6542f06e")
+			(uuid "a3295437-b6c0-41fd-a2f7-40891e089285")
 		)
 		(pin "16"
-			(uuid "efa8301f-3c72-47e9-bf6b-bd2c80d2ebe9")
+			(uuid "7214a70f-7fa3-4f38-9739-23d0c010183b")
 		)
 		(pin "34"
-			(uuid "d2d8bddf-30f3-400d-8a39-abab17824c60")
+			(uuid "dae5978e-840e-4023-9311-c72ed23192b6")
 		)
 		(pin "39"
-			(uuid "995937bb-d19a-47b0-bfa4-042ceac03f5d")
+			(uuid "426e83c5-32d4-4696-bd07-9de02dfe8712")
 		)
 		(pin "32"
-			(uuid "4fbe0a57-77ca-4d95-a8c6-bf9bbc8c8e66")
+			(uuid "59b60959-4798-4fb1-96e5-0e59a4010c1b")
 		)
 		(pin "40"
-			(uuid "3ff42cff-e608-4a06-8494-17ebb2aea77a")
+			(uuid "e908160e-5254-4eb8-92a7-4ee5135f7802")
 		)
 		(pin "36"
-			(uuid "f47fe9a7-fb91-43e3-8cb2-1a52b97633cb")
+			(uuid "e47924de-1c96-4b11-8a5d-800f4af04d82")
 		)
 		(pin "33"
-			(uuid "83f2fb40-a7b8-46d9-82cb-49ba13cc9cf6")
+			(uuid "6be29bde-08f4-4258-b333-73641ccd65b8")
 		)
 		(pin "35"
-			(uuid "9d8b31d1-755c-4ba7-850d-e204928412c9")
+			(uuid "d02d103e-6145-4111-a7bd-b576cc3e04dc")
 		)
 		(pin "38"
-			(uuid "67adfa56-b8e8-4af9-8257-53cf279542b1")
+			(uuid "e318f618-ed50-4597-ba23-cae019248999")
 		)
 		(pin "31"
-			(uuid "68cfdd4d-3bd5-4930-91fe-5c30cbf78495")
+			(uuid "a4cdacef-a917-4484-90f9-2c24c870f468")
 		)
 		(pin "37"
-			(uuid "a9ff4e47-d00a-4a8e-bbe5-549b2f1941ac")
+			(uuid "3ccbd8ae-4ace-4d35-94e9-d99723887cb0")
 		)
 		(pin "42"
-			(uuid "49fdc01a-c899-47e7-967e-e287292d3738")
+			(uuid "ded8cfda-95cf-4b1a-ade6-b174212e7cc6")
 		)
 		(pin "44"
-			(uuid "a2b401df-cbeb-4805-bc8c-a2a80cac7ecb")
+			(uuid "2425e1e4-4f9a-4e62-a646-f82723e5c8ab")
 		)
 		(pin "46"
-			(uuid "fcd90713-463b-48e2-855b-08968d183e50")
+			(uuid "791c82b0-57ee-45ec-8c7b-37cbb35c3215")
 		)
 		(pin "49"
-			(uuid "cb342e6c-4507-4c60-a44b-961878e3c6a0")
+			(uuid "1ed2a6c8-d564-4944-9883-2fe7289ba595")
 		)
 		(pin "45"
-			(uuid "5204df7e-c93a-4f7b-951e-ca848465f845")
+			(uuid "685648d3-47f0-4703-9624-5a8f2c8c3c71")
 		)
 		(pin "48"
-			(uuid "f0f5c836-3462-4ca0-a91a-347fcefcf1d6")
+			(uuid "bad3a8e0-f3ca-43a0-8fd8-ac3309f881cf")
 		)
 		(pin "47"
-			(uuid "027515b7-03b3-48a5-968c-919090c5e961")
+			(uuid "fe8aa9a6-8a9a-409d-9d64-cb0fa8c2457f")
 		)
 		(pin "43"
-			(uuid "533d9cb6-b6c8-40bc-8a07-969217cf06af")
+			(uuid "eb954c70-783e-4da7-8107-4f1d222973ac")
 		)
 		(instances
 			(project "CameraModule"
@@ -6949,7 +6906,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6d72bf67-b345-4e2d-8120-45f61cfec7e8")
+			(uuid "a5c2e94d-4c89-4b7f-be1a-36811f1e8cca")
 		)
 		(instances
 			(project "CameraModule"
@@ -7026,7 +6983,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "bcee47ec-368e-425a-bbf7-9639fe19c297")
+			(uuid "6f8acf19-c75e-4d4e-8972-000e24ff0c43")
 		)
 		(instances
 			(project "CameraModule"
@@ -7104,10 +7061,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "71052482-120e-4d03-8444-533ca0a16243")
+			(uuid "c8c36cf7-ae45-4c80-9063-3fd0dc668356")
 		)
 		(pin "2"
-			(uuid "8d66abca-7d93-425f-9a81-35b134366259")
+			(uuid "a6593a83-3dc5-41bb-a03c-1d5b59ef30b0")
 		)
 		(instances
 			(project "CameraModule"
@@ -7194,10 +7151,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "d6b3b706-f364-426d-9a6e-0bd5db3a2a2e")
+			(uuid "af702108-8a7f-49e2-a938-1c4898876d56")
 		)
 		(pin "1"
-			(uuid "6666f1d7-2132-4426-996c-c36680e0b878")
+			(uuid "2918eee2-38af-49cd-aa5a-36c528e0ff7e")
 		)
 		(instances
 			(project "CameraModule"
@@ -7276,10 +7233,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "55394187-4ec8-4cc7-a342-696192c70cf8")
+			(uuid "e0bfeb8b-11a9-4a38-8232-8cd71de9f29a")
 		)
 		(pin "1"
-			(uuid "7076dcd9-dce0-45c2-bb03-72d8fbe161c9")
+			(uuid "2fbef9e3-cd08-428b-b824-33bf3a6a3db3")
 		)
 		(instances
 			(project "CameraModule"
@@ -7357,10 +7314,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "735ebfd1-c73a-43b5-85a7-45204360b354")
+			(uuid "a7f91447-23c0-4648-9686-77322769ea04")
 		)
 		(pin "1"
-			(uuid "6ba67679-401e-45bc-aa52-510faaae3a14")
+			(uuid "b9c3b9e4-ec2f-4f8b-9368-4e47b8e02d7b")
 		)
 		(instances
 			(project "CameraModule"
@@ -7437,7 +7394,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a863d768-a506-47a0-b87f-0829e2d0846e")
+			(uuid "c02772cb-0182-47fa-a4ed-49676b73645b")
 		)
 		(instances
 			(project "CameraModule"
@@ -7513,10 +7470,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "85afdb28-9736-4f8d-9ab8-b004f4f63a72")
+			(uuid "c1afdf68-0c1b-4fab-9723-31cb68e1d240")
 		)
 		(pin "2"
-			(uuid "59977482-f618-4a19-af33-fdf3a29dbed7")
+			(uuid "bac10be1-a2a0-4f00-9083-4ff347d1ffa2")
 		)
 		(instances
 			(project "CameraModule"
@@ -7603,10 +7560,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "5536929a-a489-4fd7-8def-d1ee7d3890d1")
+			(uuid "d1439e93-1d85-4d3d-8676-2ee975c46d34")
 		)
 		(pin "1"
-			(uuid "7db86ed7-0423-4df6-bea0-e5c240bfd32a")
+			(uuid "db4a8b89-43fe-48bf-be63-de0930296e95")
 		)
 		(instances
 			(project "CameraModule"
@@ -7685,10 +7642,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "2f00bbb5-6f80-479c-90fc-14469ab10f70")
+			(uuid "0b3fe87f-fe80-4cc4-a16b-4002d4726a5a")
 		)
 		(pin "1"
-			(uuid "f5e2bf22-ad7d-42d4-8397-f560d24227b5")
+			(uuid "230d0f18-bdaf-40a1-94e6-59da81b74187")
 		)
 		(instances
 			(project "CameraModule"
@@ -7767,10 +7724,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "1406dbd2-c4b7-4d5e-b31b-60560b637ffe")
+			(uuid "2f8acef8-ca87-4901-a68d-023fc9b3523a")
 		)
 		(pin "1"
-			(uuid "ac274b5e-350d-4ded-830c-d4ab620263f9")
+			(uuid "94f2f568-def8-4e3d-82cb-b95783c4ccdb")
 		)
 		(instances
 			(project "CameraModule"
@@ -7849,10 +7806,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "27b28d2d-973d-4a7c-a980-9f9682302428")
+			(uuid "36b49be5-c6f8-4bb7-862e-51b5deefe575")
 		)
 		(pin "1"
-			(uuid "ffbe0364-916b-4a1c-bfc7-7a5de35cb11b")
+			(uuid "a7c7fe4f-a29a-4140-b3a0-90d6f245c9e2")
 		)
 		(instances
 			(project "CameraModule"
@@ -7930,10 +7887,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7178e680-bd75-415a-a3c9-c6132a4d68dd")
+			(uuid "2813f4d7-2ea0-4cb5-ba68-323933b4ecfe")
 		)
 		(pin "2"
-			(uuid "72d2150b-fab1-4a0c-bf22-2728d41128cf")
+			(uuid "d13851a8-ff97-41eb-b73c-9db1e0cb68e7")
 		)
 		(instances
 			(project "CameraModule"
@@ -7966,7 +7923,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "33n"
 			(at 90.17 148.59 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8010,10 +7967,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "beddd404-59a5-4c0f-a078-197f5bae1974")
+			(uuid "2cc5c0af-fbad-4a32-af41-afd9e3b6a4cb")
 		)
 		(pin "2"
-			(uuid "7eafce4f-72ab-4a84-adc5-0b076f2441c4")
+			(uuid "98fb2499-55b8-458b-834b-29e064c9e007")
 		)
 		(instances
 			(project "CameraModule"
@@ -8091,10 +8048,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "63c8bf6f-16b7-4e50-9449-e4321f964238")
+			(uuid "8c04f77b-a772-46c4-a127-22a878c425be")
 		)
 		(pin "2"
-			(uuid "c58b66c9-0797-437c-86bd-f9b660f4381d")
+			(uuid "3b788626-9d5a-4814-812a-443724e40db3")
 		)
 		(instances
 			(project "CameraModule"
@@ -8170,10 +8127,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "7e756704-be3c-4d4a-b541-5824ae604873")
+			(uuid "c6b11533-de76-42e1-9d65-e0543baf293a")
 		)
 		(pin "1"
-			(uuid "415aca00-ab72-4dba-809c-7239fc60d95c")
+			(uuid "fa1c8324-bdfe-45ce-85be-22d47c55a8f1")
 		)
 		(instances
 			(project "CameraModule"
@@ -8205,8 +8162,8 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead"
-			(at 131.572 88.392 90)
+		(property "Value" "BLM18KG601SN1D"
+			(at 133.604 88.646 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8249,10 +8206,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "9ceead5e-a25e-4fb7-8171-a732a510f20a")
+			(uuid "6138d9d1-3ee3-49b8-a85c-8025c3ab37f4")
 		)
 		(pin "1"
-			(uuid "c98d6a62-21a7-43a0-94e4-800d7c50902f")
+			(uuid "c746f810-f163-49ac-b505-b0617b9a9b5b")
 		)
 		(instances
 			(project "CameraModule"
@@ -8331,10 +8288,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "3f6f635c-5765-4149-914b-11a5560d7458")
+			(uuid "8db32582-9a72-48b0-911a-d4a91df0295a")
 		)
 		(pin "1"
-			(uuid "09258ba7-d3c4-4aa2-9202-f914589f242b")
+			(uuid "b134ee28-ef61-4aac-a38f-ddc604101cc6")
 		)
 		(instances
 			(project "CameraModule"
@@ -8413,10 +8370,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "92be91ef-311a-4ed6-af84-f0619c549e0a")
+			(uuid "b6745226-9d73-437b-ac32-42ad0b3547af")
 		)
 		(pin "1"
-			(uuid "01bc6848-684b-428b-a78c-48b3906215d0")
+			(uuid "b1414621-e4a5-4f3e-bb73-d687ec612137")
 		)
 		(instances
 			(project "CameraModule"
@@ -8495,10 +8452,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8e08283c-cdf8-4a34-8b2c-b38e8cd1669b")
+			(uuid "b512fd3c-db3e-4b34-9ec3-1609b149885f")
 		)
 		(pin "1"
-			(uuid "4279cf74-a93f-46c3-8608-c31273fd4ee3")
+			(uuid "a8d1bad2-f50c-4f7f-9a17-a34f29a28199")
 		)
 		(instances
 			(project "CameraModule"
@@ -8576,7 +8533,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "60a49a13-da23-4426-8774-5de60fb52c6c")
+			(uuid "4f422e62-54be-4710-b13f-11bb9d2b914e")
 		)
 		(instances
 			(project "CameraModule"
@@ -8655,10 +8612,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "300a4bd7-4b12-4a82-9ee5-44393ea850c5")
+			(uuid "dda76782-7341-4659-a0d4-168fd58a9095")
 		)
 		(pin "1"
-			(uuid "a93d8556-d4e5-4a4f-a4cc-f89df8da96cd")
+			(uuid "26e4c7ed-7ee7-4b57-b002-5b01aa543098")
 		)
 		(instances
 			(project "CameraModule"
@@ -8737,10 +8694,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "504ca338-abf6-4b80-89ae-646d4aa79877")
+			(uuid "484576ef-06b1-4be6-b476-155bd22eda7f")
 		)
 		(pin "1"
-			(uuid "d990e45f-35d5-464f-bf4d-482880d55ac2")
+			(uuid "62d4d4df-eab8-4d6e-92e7-34e25431ca3f")
 		)
 		(instances
 			(project "CameraModule"
@@ -8772,8 +8729,8 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead"
-			(at 142.748 105.41 90)
+		(property "Value" "BLM18KG601SN1D"
+			(at 146.812 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8816,10 +8773,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "a0468fd9-b05a-49b1-8565-ad823bce135c")
+			(uuid "9630b1e1-ad6c-4bb7-ab00-4b182e0ee559")
 		)
 		(pin "1"
-			(uuid "7812fabe-b14c-410c-89d4-998ca0226be4")
+			(uuid "2f8c7c7f-eeb0-40e5-a6ca-2978913c2ef3")
 		)
 		(instances
 			(project "CameraModule"
@@ -8896,7 +8853,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7037dd77-9b63-4f6f-9b93-40820ac6d95d")
+			(uuid "dc16422b-e0bd-44ae-b8e5-e14c7da7f8b4")
 		)
 		(instances
 			(project "CameraModule"
@@ -8972,10 +8929,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c9014116-ee6d-455d-abbd-3d0ea34677fc")
+			(uuid "df52b2fd-10b7-4beb-be54-9e3d5fa65f27")
 		)
 		(pin "2"
-			(uuid "36c767c3-ee8f-40fb-9699-00edf24bb397")
+			(uuid "5e9f2e86-9122-4144-b0b4-0547b0c3c854")
 		)
 		(instances
 			(project "CameraModule"
@@ -9053,10 +9010,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "3c7d4914-0df7-41bb-96f0-78b8daf284e4")
+			(uuid "bfaaf67a-c3d9-4204-91af-b7559554a371")
 		)
 		(pin "1"
-			(uuid "2b002118-dedd-4ef1-be48-294cc78c98c2")
+			(uuid "13f9256e-f9da-475a-94c9-d4a2dd016300")
 		)
 		(instances
 			(project "CameraModule"
@@ -9135,10 +9092,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "a45d6fb5-1b8b-4115-ba6a-ffd832813b3d")
+			(uuid "3db2dd3f-7768-4402-8563-40164a4ebc8d")
 		)
 		(pin "1"
-			(uuid "67e70207-7ef0-451c-a2e1-99c4ac06b6d1")
+			(uuid "22ef188e-55a8-4cff-9970-d1dd1839c2c5")
 		)
 		(instances
 			(project "CameraModule"
@@ -9215,7 +9172,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0e078619-c5eb-4050-8ec4-d6b80d5c2acf")
+			(uuid "1485e77a-e775-43a9-b4a9-d63422554c8a")
 		)
 		(instances
 			(project "CameraModule"
@@ -9291,10 +9248,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5f73bed2-83f3-4a6a-8919-ccc0ff630041")
+			(uuid "08334428-6562-4384-8fc7-bfed39b6d817")
 		)
 		(pin "2"
-			(uuid "360d3413-94c4-44b9-abbf-7ec05f2f26cc")
+			(uuid "7c4322ac-cd39-4ffe-b796-c80374f1391e")
 		)
 		(instances
 			(project "CameraModule"
@@ -9373,10 +9330,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "c52ff1fa-85ec-414c-a3e8-d762a43d3e05")
+			(uuid "dc802ec5-35d2-49bc-a63b-1c7ebdfc1de4")
 		)
 		(pin "1"
-			(uuid "99c99f36-1790-4043-bea0-377e6af24a0e")
+			(uuid "13694211-c5d0-4f8e-9de6-5a60a6dbce23")
 		)
 		(instances
 			(project "CameraModule"
@@ -9454,10 +9411,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "83424a9c-1952-4956-8988-426c6b3b11df")
+			(uuid "48905473-d882-44c2-9e25-34e4ff5c38f4")
 		)
 		(pin "2"
-			(uuid "ad2e9478-faea-406a-b2db-da0a415df098")
+			(uuid "5acd6683-1a87-4dcb-a093-24f6c346c630")
 		)
 		(instances
 			(project "CameraModule"
@@ -9536,10 +9493,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "881561d0-0a69-462a-832e-a90a75996c29")
+			(uuid "b08c94af-1f75-4345-9986-c09cd20ae41e")
 		)
 		(pin "1"
-			(uuid "a44f94cb-aacf-44df-86f4-a30ee345efe5")
+			(uuid "b14feaf8-41d9-4748-9416-28ebdd52a8df")
 		)
 		(instances
 			(project "CameraModule"
@@ -9618,10 +9575,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "1e8214e8-fa74-4d0d-b3b3-2d43e674cdc0")
+			(uuid "df174ebd-2170-4f14-a67d-37d0d8c8982e")
 		)
 		(pin "1"
-			(uuid "da7cfe98-9f69-4d00-b218-db390eb5a520")
+			(uuid "ee98cba3-aca0-430f-9ed8-c5bc04ca7ad5")
 		)
 		(instances
 			(project "CameraModule"
@@ -9700,10 +9657,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "0c150370-4274-44d3-89f3-75533aae26c9")
+			(uuid "98bd9e4e-62f5-4687-ba27-04de0e4e3254")
 		)
 		(pin "1"
-			(uuid "24994f24-3fa1-4c05-9205-8efb7e6e68c6")
+			(uuid "ed9613f7-df5c-4b8f-8aa7-f1bc3b0106d9")
 		)
 		(instances
 			(project "CameraModule"
@@ -9782,10 +9739,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "4d925536-1d62-4ebd-a909-73f3d7624acd")
+			(uuid "07ebfa7b-246b-48e9-ac95-4ba6e07df30a")
 		)
 		(pin "1"
-			(uuid "845c95d1-80d3-42bf-8b86-62c1d890e23e")
+			(uuid "486d966a-7c96-4f2d-be16-efd4b7051ad0")
 		)
 		(instances
 			(project "CameraModule"
@@ -9864,10 +9821,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "f2ddb734-1d53-4bcc-8d15-dd278dcb44ea")
+			(uuid "3123cce4-9df0-43ba-accd-0ac0a464ab73")
 		)
 		(pin "1"
-			(uuid "6ee425cd-a9bf-4327-8aaf-e2ab2f24d1a2")
+			(uuid "70d9cee6-2734-4325-83dd-4ebc7911f0fa")
 		)
 		(instances
 			(project "CameraModule"
@@ -9946,10 +9903,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "5aa839f3-7a16-4392-abe8-9f30f0779225")
+			(uuid "06fe6220-b962-4e69-9489-0cf6c573d4a2")
 		)
 		(pin "1"
-			(uuid "e0be5e04-584a-4440-867f-f6c8b3bd3abd")
+			(uuid "6d5f47bd-a4df-498b-9cab-d664fd9d9879")
 		)
 		(instances
 			(project "CameraModule"
