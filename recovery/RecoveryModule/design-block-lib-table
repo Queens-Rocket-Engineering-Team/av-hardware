@@ -1,0 +1,4 @@
+(design_block_lib_table
+	(version 7)
+	(lib (name "board_modules.pretty") (type "KiCad") (uri "${KIPRJMOD}/board_modules.pretty") (options "") (descr ""))
+)

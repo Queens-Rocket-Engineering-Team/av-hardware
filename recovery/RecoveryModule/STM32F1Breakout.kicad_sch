@@ -15218,7 +15218,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "SWD_CONN"
 			(at 55.753 117.729 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15228,7 +15228,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical"
+		(property "Footprint" "swd-conn:SWD_PinHeader_1x04_P2.54mm_Horizontal_SMD"
 			(at 54.61 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -16792,7 +16792,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 59.69 201.93 0)
 			(hide yes)
 			(show_name no)

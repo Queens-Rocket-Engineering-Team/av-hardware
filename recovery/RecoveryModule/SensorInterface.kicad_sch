@@ -5797,7 +5797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CONN_GT8E-6P-2H(55)"
+		(property "Footprint" "GPS_6P_CONN:CONN_GT8E-6P-2H(55)"
 			(at 109.22 177.8 0)
 			(hide yes)
 			(show_name no)

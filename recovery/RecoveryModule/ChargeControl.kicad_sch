@@ -133,7 +133,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x02"
+		(symbol "Connector_Generic:Conn_02x02_Counter_Clockwise"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -144,7 +144,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 2.54 0)
+				(at 1.27 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -153,8 +153,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_02x02_Counter_Clockwise"
+				(at 1.27 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -185,7 +185,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, double row, 02x02, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -207,7 +207,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -218,10 +218,10 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_1_1"
+			(symbol "Conn_02x02_Counter_Clockwise_1_1"
 				(rectangle
 					(start -1.27 1.27)
-					(end 1.27 -3.81)
+					(end 3.81 -3.81)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -244,6 +244,28 @@
 				(rectangle
 					(start -1.27 -2.413)
 					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -281,6 +303,42 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1848,6 +1906,34 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "DROGUE\n"
+		(exclude_from_sim no)
+		(at 173.228 69.342 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "408174ad-bd07-4f91-8f5e-b2d276ebc9b1")
+	)
+	(text "MAIN"
+		(exclude_from_sim no)
+		(at 144.526 69.342 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "4be7b322-b27f-462c-bfd2-e579fb20d87d")
+	)
 	(text "LED target I is 5mA\n\nFor a white LED, Vf = 3.2V\n\nR = (Vbatt - Vf) / I\nR = (8.4 - 3.2) / 5ma = 1040 (~1k)\n"
 		(exclude_from_sim no)
 		(at 56.388 134.62 0)
@@ -1921,12 +2007,6 @@
 		(uuid "1f392030-e2f0-48ba-bae6-e1f2d4570ac3")
 	)
 	(junction
-		(at 128.27 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "21b475ca-5463-409d-b26f-3ff58b84e0ff")
-	)
-	(junction
 		(at 90.17 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1961,12 +2041,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a828850-072a-4cca-8f28-ffd877165787")
-	)
-	(junction
-		(at 227.33 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b1c5fdf-e42b-45e0-8333-93696d902878")
 	)
 	(junction
 		(at 215.9 81.28)
@@ -2005,6 +2079,12 @@
 		(uuid "ad25d814-86b5-4161-8c8b-bff764424366")
 	)
 	(junction
+		(at 128.27 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad81f682-2291-482c-b948-24a694606f0c")
+	)
+	(junction
 		(at 135.89 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2035,6 +2115,12 @@
 		(uuid "d554036e-1e16-4280-b6f2-0ca29e0af0dc")
 	)
 	(junction
+		(at 177.8 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e89ed858-ef72-4543-9319-bf7c69a17723")
+	)
+	(junction
 		(at 234.95 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2051,6 +2137,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fafa43a5-95a7-47c0-a6f4-0ad96aca4a8c")
+	)
+	(wire
+		(pts
+			(xy 177.8 71.12) (xy 177.8 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01a2a213-3c8e-4ba6-9ec3-f7ff9fec1a35")
 	)
 	(wire
 		(pts
@@ -2081,6 +2177,26 @@
 			(type default)
 		)
 		(uuid "06181630-0128-488f-998f-3903ec759e7f")
+	)
+	(wire
+		(pts
+			(xy 234.95 73.66) (xy 166.37 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0aa7f432-4448-4db4-ade6-45350465e164")
+	)
+	(wire
+		(pts
+			(xy 128.27 80.01) (xy 128.27 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0de22a2e-b169-4c64-b3f5-b4e2f880a8d0")
 	)
 	(wire
 		(pts
@@ -2141,16 +2257,6 @@
 			(type default)
 		)
 		(uuid "348ae25e-76d9-4d08-ac8b-b51ef3299b20")
-	)
-	(wire
-		(pts
-			(xy 128.27 80.01) (xy 133.35 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36be9d5f-1ac4-487e-9ec0-7e4b32e2e6d3")
 	)
 	(wire
 		(pts
@@ -2224,6 +2330,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 73.66) (xy 234.95 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dcc7bbd-03a6-4260-827b-88dcb9fdadc4")
+	)
+	(wire
+		(pts
 			(xy 93.98 110.49) (xy 90.17 110.49)
 		)
 		(stroke
@@ -2264,13 +2380,23 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 76.2) (xy 215.9 81.28)
+			(xy 215.9 71.12) (xy 215.9 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "86dc0455-1c57-48ab-b013-a2a1e2a3dd80")
+	)
+	(wire
+		(pts
+			(xy 135.89 73.66) (xy 153.67 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a192056-9d94-4460-9e85-b6e9839a56f2")
 	)
 	(wire
 		(pts
@@ -2324,6 +2450,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 71.12) (xy 177.8 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b159b4fc-cb8e-468b-a3d8-dc65f1ac0f7c")
+	)
+	(wire
+		(pts
 			(xy 234.95 88.9) (xy 234.95 100.33)
 		)
 		(stroke
@@ -2351,16 +2487,6 @@
 			(type default)
 		)
 		(uuid "bd776587-7ac2-4c7a-afe4-4f5c5025116e")
-	)
-	(wire
-		(pts
-			(xy 227.33 78.74) (xy 232.41 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfae7ff6-94d6-4bdf-a6c6-b9157dcc70e4")
 	)
 	(wire
 		(pts
@@ -2414,7 +2540,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 80.01) (xy 135.89 90.17)
+			(xy 135.89 73.66) (xy 135.89 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2431,16 +2557,6 @@
 			(type default)
 		)
 		(uuid "dae21c75-c240-4208-b0de-35c6e2e5518b")
-	)
-	(wire
-		(pts
-			(xy 234.95 78.74) (xy 234.95 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ddb00da6-1246-4f85-8e11-a52201a786a4")
 	)
 	(wire
 		(pts
@@ -2501,6 +2617,16 @@
 			(type default)
 		)
 		(uuid "f5998b61-f6ac-4d76-b069-464072117b28")
+	)
+	(wire
+		(pts
+			(xy 128.27 71.12) (xy 153.67 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f68329c3-6dcb-4949-8397-fcf794c1b0d9")
 	)
 	(wire
 		(pts
@@ -2734,164 +2860,6 @@
 			(project "RecoveryModule"
 				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/19bbdc55-007f-4e71-95b5-945613d5355f"
 					(reference "Q1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 232.41 73.66 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "050ec305-34cb-45e6-979d-8c8d4e2159f1")
-		(property "Reference" "J5"
-			(at 232.918 68.326 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "DROGUE_EMATCH"
-			(at 226.568 70.612 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TerminalBlock_WAGO:TerminalBlock_WAGO_2601-1102_1x02_P3.50mm_Horizontal"
-			(at 232.41 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 232.41 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 232.41 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "WM1860-ND"
-			(at 232.41 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DATASHEET_URL" ""
-			(at 232.41 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 232.41 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 232.41 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" ""
-			(at 232.41 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SOURCE_URL" ""
-			(at 232.41 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C7509568"
-			(at 232.41 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f1bbe607-1872-4b6d-840a-626f1140b18a")
-		)
-		(pin "2"
-			(uuid "f3d50eb7-c8b2-4c77-9c17-36633184a996")
-		)
-		(instances
-			(project "RecoveryModule"
-				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/19bbdc55-007f-4e71-95b5-945613d5355f"
-					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -4167,7 +4135,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 215.9 76.2 0)
+		(at 215.9 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4177,7 +4145,7 @@
 		(dnp no)
 		(uuid "4bd742b2-f90a-4ff4-abe5-86ec3b96f4e5")
 		(property "Reference" "#PWR040"
-			(at 215.9 80.01 0)
+			(at 215.9 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4188,7 +4156,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 215.9 70.612 0)
+			(at 216.154 66.802 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4198,7 +4166,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 76.2 0)
+			(at 215.9 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4209,7 +4177,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 76.2 0)
+			(at 215.9 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4220,7 +4188,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 215.9 76.2 0)
+			(at 215.9 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5468,6 +5436,92 @@
 			(project "RecoveryModule"
 				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/19bbdc55-007f-4e71-95b5-945613d5355f"
 					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x02_Counter_Clockwise")
+		(at 158.75 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "995b6619-8275-44e2-bb86-555f1109e91e")
+		(property "Reference" "J8"
+			(at 160.02 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EMATCH_CONN"
+			(at 160.02 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43045-0410_2x02-1MP_P3.00mm_Horizontal"
+			(at 158.75 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x02, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 158.75 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "02eaa252-fb98-4f7f-8f68-87178378c3be")
+		)
+		(pin "2"
+			(uuid "39246cf0-b065-4036-9fc3-9a83a60bcaa6")
+		)
+		(pin "4"
+			(uuid "5dc7e397-0302-417a-9040-7b5bf6d25e81")
+		)
+		(pin "1"
+			(uuid "cddb43b5-28c2-4f87-b1c1-26c634446bb7")
+		)
+		(instances
+			(project "RecoveryModule"
+				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/19bbdc55-007f-4e71-95b5-945613d5355f"
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -7047,164 +7101,6 @@
 			(project "RecoveryModule"
 				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/19bbdc55-007f-4e71-95b5-945613d5355f"
 					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 133.35 74.93 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ec38b9ab-0132-4fb5-9f69-a8763998d0e2")
-		(property "Reference" "J4"
-			(at 133.35 69.85 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "MAIN_EMATCH"
-			(at 128.778 72.136 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TerminalBlock_WAGO:TerminalBlock_WAGO_2601-1102_1x02_P3.50mm_Horizontal"
-			(at 133.35 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 133.35 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey" "WM1860-ND"
-			(at 133.35 74.93 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DATASHEET_URL" ""
-			(at 133.35 74.93 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" ""
-			(at 133.35 74.93 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" ""
-			(at 133.35 74.93 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" ""
-			(at 133.35 74.93 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SOURCE_URL" ""
-			(at 133.35 74.93 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "C7509568"
-			(at 133.35 74.93 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e70f5bd1-6a34-4743-acb2-a7cf5f51979b")
-		)
-		(pin "2"
-			(uuid "5a3df735-d7e5-45e2-8ea9-bede26ffa9d9")
-		)
-		(instances
-			(project "RecoveryModule"
-				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/19bbdc55-007f-4e71-95b5-945613d5355f"
-					(reference "J4")
 					(unit 1)
 				)
 			)
