@@ -20,8 +20,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 8.89 6.35 0)
+			(property "Reference" "J3"
+				(at 17.78 -8.382 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -31,7 +31,7 @@
 				)
 			)
 			(property "Value" "GT8E-6P-2H(55)"
-				(at 0 3.81 0)
+				(at 26.162 -6.096 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -40,7 +40,7 @@
 					)
 				)
 			)
-			(property "Footprint" "footprints:CONN_GT8E-6P-2H(55)"
+			(property "Footprint" "GPS_6P_CONN:CONN_GT8E-6P-2H(55)"
 				(at 0 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -52,7 +52,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "${KIPRJMOD}/../docs/datasheets/CONN-GT8E.pdf"
 				(at 0 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -65,6 +65,72 @@
 				)
 			)
 			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Digikey" " 26-GT8E-6P-2H(55)TR-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "DATASHEET_URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MANUFACTURER" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SOURCE_URL" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -97,18 +163,20 @@
 					)
 				)
 			)
-			(symbol "GT8E-6P-2H(55)_1_1"
+			(symbol "GT8E-6P-2H(55)_1_0"
 				(rectangle
 					(start 5.08 2.54)
 					(end 15.24 -15.24)
 					(stroke
 						(width 0)
-						(type default)
+						(type solid)
 					)
 					(fill
 						(type background)
 					)
 				)
+			)
+			(symbol "GT8E-6P-2H(55)_1_1"
 				(polyline
 					(pts
 						(xy 10.16 0) (xy 5.08 0)
@@ -1176,8 +1244,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 51.816 -20.066 0)
+			(property "Reference" "U10"
+				(at 9.652 8.128 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1187,7 +1255,7 @@
 				)
 			)
 			(property "Value" "LPS27HHWTR"
-				(at 51.816 -22.606 0)
+				(at 14.732 6.096 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1231,6 +1299,72 @@
 					)
 				)
 			)
+			(property "JLCPCB" "C3010792"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "DATASHEET_URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MANUFACTURER" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Package" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "SOURCE_URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_locked" ""
 				(at 0 0 0)
 				(show_name no)
@@ -1264,18 +1398,6 @@
 				)
 			)
 			(symbol "LPS27HHWTR_0_1"
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 -17.78)
-					)
-					(stroke
-						(width 0.127)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(polyline
 					(pts
 						(xy 7.62 -17.78) (xy 58.42 -17.78)
@@ -1508,6 +1630,20 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(symbol "LPS27HHWTR_1_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -17.78)
+					)
+					(stroke
+						(width 0.127)
+						(type solid)
+					)
+					(fill
+						(type background)
 					)
 				)
 			)
@@ -2609,9 +2745,9 @@
 		)
 		(uuid "9760cef5-5859-4c3f-87f9-60382df174e5")
 	)
-	(text "- Independent I2C bus @ 100KHz\n- LED is OFF when in reset state (RST LOW)\n- LED is ON when in non-reset state."
+	(text "- I2C2 @ 100KHz\n"
 		(exclude_from_sim no)
-		(at 20.574 156.972 0)
+		(at 20.574 154.686 0)
 		(effects
 			(font
 				(face "Cambria")
@@ -4370,6 +4506,7 @@
 		)
 		(property "Value" "GND"
 			(at 181.61 116.84 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4586,7 +4723,7 @@
 		(dnp no)
 		(uuid "3bf4bc29-4327-46a2-bd6a-07b9c5fa5cbf")
 		(property "Reference" "U9"
-			(at 97.79 27.94 0)
+			(at 96.266 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4597,7 +4734,7 @@
 			)
 		)
 		(property "Value" "LSM6DSV32XTR"
-			(at 97.79 30.226 0)
+			(at 96.266 30.734 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4607,7 +4744,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LGA-14L_2p5X3p0X0p86_STM"
+		(property "Footprint" "LSM6DSV32XTR:LSM6DSV32XTR"
 			(at 72.898 18.542 0)
 			(hide yes)
 			(show_name no)
@@ -4865,6 +5002,7 @@
 		)
 		(property "Value" "GND"
 			(at 181.61 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4930,7 +5068,7 @@
 		(dnp no)
 		(uuid "57bc6218-6eb4-42a4-8395-42f12fb1bd43")
 		(property "Reference" "U10"
-			(at 100.33 92.964 0)
+			(at 98.552 93.472 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4940,7 +5078,7 @@
 			)
 		)
 		(property "Value" "LPS27HHWTR"
-			(at 106.172 95.1798 0)
+			(at 103.632 95.504 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4949,7 +5087,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QFN_HHWTR_STM"
+		(property "Footprint" "LPS27HHWTR:LPS27HHWTR"
 			(at 77.978 85.598 0)
 			(hide yes)
 			(show_name no)
@@ -5631,7 +5769,7 @@
 		(dnp no)
 		(uuid "895a8f48-d3d5-4d39-8e76-9dc7d0e21e19")
 		(property "Reference" "C23"
-			(at 186.69 105.41 0)
+			(at 187.96 105.918 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5642,7 +5780,7 @@
 			)
 		)
 		(property "Value" "4u7"
-			(at 187.96 107.95 0)
+			(at 187.96 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6310,7 +6448,7 @@
 		(dnp no)
 		(uuid "d54b16bc-b9dd-4c79-9567-173034eff975")
 		(property "Reference" "C21"
-			(at 175.514 105.664 0)
+			(at 176.53 105.918 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6321,7 +6459,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 177.8 108.204 0)
+			(at 177.8 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

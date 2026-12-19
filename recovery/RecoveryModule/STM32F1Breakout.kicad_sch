@@ -10105,6 +10105,7 @@
 		)
 		(property "Value" "GND"
 			(at 213.36 254 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10475,7 +10476,7 @@
 		(dnp no)
 		(uuid "1fbdfc37-5e6f-4c33-b030-ad884ef23d02")
 		(property "Reference" "C2"
-			(at 53.848 147.828 90)
+			(at 54.356 147.828 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12663,6 +12664,7 @@
 		)
 		(property "Value" "GND"
 			(at 300.99 224.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12741,6 +12743,7 @@
 		)
 		(property "Value" "GND"
 			(at 90.17 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12819,6 +12822,7 @@
 		)
 		(property "Value" "GND"
 			(at 208.28 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16050,6 +16054,7 @@
 		)
 		(property "Value" "GND"
 			(at 318.77 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16115,7 +16120,7 @@
 		(dnp no)
 		(uuid "ae150825-0fb3-4e88-b68d-a74ec3eb3a83")
 		(property "Reference" "U7"
-			(at 189.738 191.262 0)
+			(at 222.758 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16126,7 +16131,7 @@
 			)
 		)
 		(property "Value" "STM32F103CBT6"
-			(at 189.738 193.04 0)
+			(at 222.758 188.468 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17034,10 +17039,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d1e2e1e5-13d9-415e-b1a6-2084d5d142fb")
 		(property "Reference" "C5"
-			(at 171.45 238.7599 0)
+			(at 169.926 238.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17048,7 +17052,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 171.45 241.2999 0)
+			(at 169.926 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18106,6 +18110,7 @@
 		)
 		(property "Value" "GND"
 			(at 165.1 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
