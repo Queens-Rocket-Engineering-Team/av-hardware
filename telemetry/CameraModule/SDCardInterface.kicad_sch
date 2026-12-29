@@ -3111,7 +3111,7 @@
 		(uuid "fde1c4f0-9093-4ba8-be7a-0eabebf88caf")
 	)
 	(hierarchical_label "SDMMC_D1"
-		(shape input)
+		(shape bidirectional)
 		(at 323.85 168.91 0)
 		(effects
 			(font
@@ -3122,7 +3122,7 @@
 		(uuid "0704d652-1b54-4474-8256-86a11ca82f69")
 	)
 	(hierarchical_label "SDMMC_CMD"
-		(shape input)
+		(shape bidirectional)
 		(at 262.89 171.45 180)
 		(effects
 			(font
@@ -3133,7 +3133,7 @@
 		(uuid "41d75f64-3679-4eb3-845d-1adcfb94d2ee")
 	)
 	(hierarchical_label "SDMMC_D2"
-		(shape input)
+		(shape bidirectional)
 		(at 261.62 175.26 180)
 		(effects
 			(font
@@ -3144,7 +3144,7 @@
 		(uuid "4a347bc4-a4cd-4223-9f31-27e1d20c0b0e")
 	)
 	(hierarchical_label "SDMMC_D0"
-		(shape input)
+		(shape bidirectional)
 		(at 323.85 166.37 0)
 		(effects
 			(font
@@ -3166,7 +3166,7 @@
 		(uuid "9b46dc2b-b661-414a-82b8-400389583a7f")
 	)
 	(hierarchical_label "SD_DETECT"
-		(shape input)
+		(shape output)
 		(at 254 148.59 180)
 		(effects
 			(font
@@ -3177,7 +3177,7 @@
 		(uuid "bd586152-02ff-4def-80f4-aedb24d49382")
 	)
 	(hierarchical_label "SDMMC_D3"
-		(shape input)
+		(shape bidirectional)
 		(at 261.62 179.07 180)
 		(effects
 			(font

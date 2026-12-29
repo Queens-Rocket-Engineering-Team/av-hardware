@@ -654,7 +654,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDMMC_CMD" input
+		(pin "SDMMC_CMD" bidirectional
 			(at 142.24 157.48 0)
 			(uuid "272118a5-08f2-4939-a6f0-4007266839f5")
 			(effects
@@ -664,7 +664,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDMMC_D0" input
+		(pin "SDMMC_D0" bidirectional
 			(at 142.24 162.56 0)
 			(uuid "930d886d-46f0-4e3c-8a8a-b12fd4201a7d")
 			(effects
@@ -674,7 +674,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDMMC_D1" input
+		(pin "SDMMC_D1" bidirectional
 			(at 142.24 165.1 0)
 			(uuid "eaa0d1e1-8762-4ee7-9eca-d3ae16013b2b")
 			(effects
@@ -684,7 +684,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDMMC_D2" input
+		(pin "SDMMC_D2" bidirectional
 			(at 142.24 167.64 0)
 			(uuid "b05f09bd-bf45-4294-9aaa-49f9d78bfe18")
 			(effects
@@ -694,7 +694,7 @@
 				(justify right)
 			)
 		)
-		(pin "SDMMC_D3" input
+		(pin "SDMMC_D3" bidirectional
 			(at 142.24 170.18 0)
 			(uuid "b0243757-028f-4d65-9604-ef1aaa0a41d8")
 			(effects
@@ -704,7 +704,7 @@
 				(justify right)
 			)
 		)
-		(pin "SD_DETECT" input
+		(pin "SD_DETECT" output
 			(at 142.24 175.26 0)
 			(uuid "8d44434d-875b-4beb-9c66-774db9dd7738")
 			(effects
