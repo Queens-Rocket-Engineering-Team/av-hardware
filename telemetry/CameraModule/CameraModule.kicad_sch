@@ -10,6 +10,246 @@
 		(comment 1 "Contributors: Jeevan Sanchez, Johann Samuel Nana, Kshirja Rajput")
 	)
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 153.67 162.56) (xy 142.24 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "089b2c5b-f29f-4ca9-99e4-6aa4b18dcfae")
+	)
+	(wire
+		(pts
+			(xy 158.75 167.64) (xy 142.24 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "168d9199-d478-4c4a-a62a-f97e6b6e06e6")
+	)
+	(wire
+		(pts
+			(xy 168.91 148.59) (xy 167.64 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5962faf3-afd9-43ae-ada6-7478e00c6053")
+	)
+	(wire
+		(pts
+			(xy 165.1 175.26) (xy 142.24 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59df9ee1-78fa-4afb-a624-7af99d47f115")
+	)
+	(wire
+		(pts
+			(xy 168.91 133.35) (xy 153.67 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d7a06ff-66dd-46be-ac7f-59585ead46cc")
+	)
+	(wire
+		(pts
+			(xy 148.59 154.94) (xy 142.24 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79dc9c75-3f29-4220-8a4a-96c075ce2f1e")
+	)
+	(wire
+		(pts
+			(xy 156.21 135.89) (xy 156.21 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7df79a71-c3d1-454c-b76a-0e26d3c7cab8")
+	)
+	(wire
+		(pts
+			(xy 168.91 146.05) (xy 165.1 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f5bbd85-b5b9-436e-8043-f86df8628772")
+	)
+	(wire
+		(pts
+			(xy 158.75 138.43) (xy 158.75 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81a882bd-0172-4510-be3e-ffdc90416571")
+	)
+	(wire
+		(pts
+			(xy 161.29 140.97) (xy 161.29 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cae34bd-d16b-46bc-a301-e0cf9456cf9f")
+	)
+	(wire
+		(pts
+			(xy 167.64 177.8) (xy 142.24 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a95a7e6c-581a-4251-8662-97885f2261cb")
+	)
+	(wire
+		(pts
+			(xy 149.86 128.27) (xy 149.86 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8fd8ae3-1127-4846-949a-19d65e74e2e0")
+	)
+	(wire
+		(pts
+			(xy 149.86 157.48) (xy 142.24 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb528e1c-7e7e-4ffd-a012-041218052ccc")
+	)
+	(wire
+		(pts
+			(xy 148.59 125.73) (xy 148.59 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c22329ee-527b-4832-a6a7-2cc21ff9657b")
+	)
+	(wire
+		(pts
+			(xy 156.21 165.1) (xy 142.24 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caa10f9d-a359-47c0-a244-a627bb759bb9")
+	)
+	(wire
+		(pts
+			(xy 168.91 125.73) (xy 148.59 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6585ca9-0b98-4e50-8042-05a11fb822d7")
+	)
+	(wire
+		(pts
+			(xy 161.29 170.18) (xy 142.24 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9a55719-cdb2-4971-98b4-b84bd4963bbf")
+	)
+	(wire
+		(pts
+			(xy 168.91 140.97) (xy 161.29 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc95aa3e-d4f0-4be1-9f1f-761dfe2e7846")
+	)
+	(wire
+		(pts
+			(xy 167.64 148.59) (xy 167.64 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7d2b05c-9d78-4c79-8472-4d137c00ddaf")
+	)
+	(wire
+		(pts
+			(xy 153.67 133.35) (xy 153.67 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e87902ac-9d11-4a89-a945-0acba7999d10")
+	)
+	(wire
+		(pts
+			(xy 168.91 135.89) (xy 156.21 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb7383b0-6cde-4721-ab01-dd9c08b5d8db")
+	)
+	(wire
+		(pts
+			(xy 168.91 138.43) (xy 158.75 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb56be66-04de-434c-a997-186fc0b6f4dc")
+	)
+	(wire
+		(pts
+			(xy 165.1 146.05) (xy 165.1 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd3c5c60-c91a-4ac5-b9e8-adb8b0984f93")
+	)
+	(wire
+		(pts
+			(xy 149.86 128.27) (xy 168.91 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd9a6033-39c6-43df-b22a-afcc4f57338c")
+	)
 	(sheet
 		(at 255.905 147.955)
 		(size 60.325 38.1)
@@ -232,6 +472,86 @@
 				(justify left top)
 			)
 		)
+		(pin "SDMMC_CLK" output
+			(at 168.91 125.73 180)
+			(uuid "ee754665-e161-44a3-a405-41a47d527a79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDMMC_CMD" bidirectional
+			(at 168.91 128.27 180)
+			(uuid "a6b25097-d735-49fb-a51d-942654c0b7db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDMMC_D0" bidirectional
+			(at 168.91 133.35 180)
+			(uuid "9fd604e1-f117-4f63-ae16-8429baecbf15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDMMC_D1" bidirectional
+			(at 168.91 135.89 180)
+			(uuid "ec8fefe5-0e54-4c82-baa0-5def18d716a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDMMC_D2" bidirectional
+			(at 168.91 138.43 180)
+			(uuid "e7d23b3f-296c-4a3d-824d-a28ae870a646")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDMMC_D3" bidirectional
+			(at 168.91 140.97 180)
+			(uuid "c34d9c68-3ca6-43c3-b958-96439e8c2731")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_DETECT" input
+			(at 168.91 146.05 180)
+			(uuid "61c45e57-f175-41d5-8dd3-e4156a6ae3dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_POWER_EN" output
+			(at 168.91 148.59 180)
+			(uuid "7f9bbb4f-b0a8-4ff2-b573-642251756d62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "CameraModule"
 				(path "/07b5f413-49d3-4304-bf67-3bc410336e45"
@@ -322,6 +642,86 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "SDMMC_CLK" input
+			(at 142.24 154.94 0)
+			(uuid "0eb77fb5-da9f-440f-8d5a-93621605e5e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDMMC_CMD" input
+			(at 142.24 157.48 0)
+			(uuid "272118a5-08f2-4939-a6f0-4007266839f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDMMC_D0" input
+			(at 142.24 162.56 0)
+			(uuid "930d886d-46f0-4e3c-8a8a-b12fd4201a7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDMMC_D1" input
+			(at 142.24 165.1 0)
+			(uuid "eaa0d1e1-8762-4ee7-9eca-d3ae16013b2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDMMC_D2" input
+			(at 142.24 167.64 0)
+			(uuid "b05f09bd-bf45-4294-9aaa-49f9d78bfe18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDMMC_D3" input
+			(at 142.24 170.18 0)
+			(uuid "b0243757-028f-4d65-9604-ef1aaa0a41d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_DETECT" input
+			(at 142.24 175.26 0)
+			(uuid "8d44434d-875b-4beb-9c66-774db9dd7738")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_POWER_EN" input
+			(at 142.24 177.8 0)
+			(uuid "284e1c7f-ad9f-436a-95f0-0c585118f66b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

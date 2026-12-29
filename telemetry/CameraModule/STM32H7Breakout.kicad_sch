@@ -9023,7 +9023,7 @@
 		(uuid "f5857209-68e3-45bd-a45f-47a5983110c9")
 	)
 	(hierarchical_label "SDMMC_D0"
-		(shape input)
+		(shape bidirectional)
 		(at 255.27 147.32 0)
 		(effects
 			(font
@@ -9065,6 +9065,39 @@
 			(justify left)
 		)
 		(uuid "2dc55309-f767-47ff-90f4-a6f36b102698")
+	)
+	(hierarchical_label "SDMMC_CMD"
+		(shape bidirectional)
+		(at 200.66 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2f5dc72e-c0f5-4086-a2a4-aff5a5fce5e3")
+	)
+	(hierarchical_label "SD_DETECT"
+		(shape input)
+		(at 200.66 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "36605d57-be90-417b-86e1-92a39f4e45d0")
+	)
+	(hierarchical_label "SD_POWER_EN"
+		(shape output)
+		(at 200.66 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3781bcbf-60fc-4130-b292-962882fbc9be")
 	)
 	(hierarchical_label "DCMI_D3"
 		(shape input)
@@ -9122,7 +9155,7 @@
 		(uuid "748b0777-70cd-4afc-bd9c-1d8d52e29820")
 	)
 	(hierarchical_label "SDMMC_D2"
-		(shape input)
+		(shape bidirectional)
 		(at 255.27 119.38 0)
 		(effects
 			(font
@@ -9177,7 +9210,7 @@
 		(uuid "d1c8e499-68e5-4ffa-bf3b-9df962e4aad5")
 	)
 	(hierarchical_label "SDMMC_D1"
-		(shape input)
+		(shape bidirectional)
 		(at 255.27 149.86 0)
 		(effects
 			(font
@@ -9188,7 +9221,7 @@
 		(uuid "d4df499d-ed1f-45dc-9e06-058e7d0b95bb")
 	)
 	(hierarchical_label "SDMMC_D3"
-		(shape input)
+		(shape bidirectional)
 		(at 255.27 121.92 0)
 		(effects
 			(font
@@ -9199,7 +9232,7 @@
 		(uuid "e500889a-658a-4afa-8bea-4a8772742797")
 	)
 	(hierarchical_label "SDMMC_CLK"
-		(shape input)
+		(shape output)
 		(at 265.43 157.48 0)
 		(effects
 			(font
