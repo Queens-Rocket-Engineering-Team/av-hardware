@@ -4038,7 +4038,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:BSS84"
+		(symbol "Transistor_FET:AO3401A"
 			(pin_names
 				(hide yes)
 			)
@@ -4058,7 +4058,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "BSS84"
+			(property "Value" "AO3401A"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4082,7 +4082,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "http://assets.nexperia.com/documents/data-sheet/BSS84.pdf"
+			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
 				(at 5.08 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4094,7 +4094,7 @@
 					(justify left)
 				)
 			)
-			(property "Description" "-0.13A Id, -50V Vds, P-Channel MOSFET, SOT-23"
+			(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4127,7 +4127,7 @@
 					)
 				)
 			)
-			(symbol "BSS84_0_1"
+			(symbol "AO3401A_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -4294,7 +4294,7 @@
 					)
 				)
 			)
-			(symbol "BSS84_1_1"
+			(symbol "AO3401A_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -5654,6 +5654,12 @@
 		(uuid "3694daf3-dc05-4ccd-9371-3450ca4c49ac")
 	)
 	(junction
+		(at 100.33 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c9bb231-4ad1-4b00-92a0-336d523341f5")
+	)
+	(junction
 		(at 116.84 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5750,22 +5756,10 @@
 		(uuid "6fd45674-0a42-4068-8dae-b22c6574882e")
 	)
 	(junction
-		(at 100.33 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "775198de-be31-4346-a536-2c380244872d")
-	)
-	(junction
 		(at 307.34 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a4d169e-2021-4da1-823a-b8f9fdd8db1b")
-	)
-	(junction
-		(at 91.44 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a8e0766-02e6-4dee-aa3f-143d31804776")
 	)
 	(junction
 		(at 92.71 261.62)
@@ -5778,6 +5772,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "848b942e-a958-44bb-acc2-2d8e47bf5f22")
+	)
+	(junction
+		(at 57.15 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84ead35f-8daf-41b6-b5ef-b38b0e8a4bfb")
 	)
 	(junction
 		(at 158.75 127)
@@ -5840,12 +5840,6 @@
 		(uuid "9c76526c-c944-4d12-a1d1-95a9b3599442")
 	)
 	(junction
-		(at 100.33 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9dd7f460-a46c-4bf1-8bb0-505e695b3b93")
-	)
-	(junction
 		(at 88.9 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5868,6 +5862,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a12b5f52-057e-4099-82b9-2435931557d1")
+	)
+	(junction
+		(at 100.33 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab34f537-d6b8-4d50-bc87-4c1c92faf537")
 	)
 	(junction
 		(at 146.05 46.99)
@@ -5900,6 +5900,12 @@
 		(uuid "b82d3174-2d42-494d-960f-12faf6a94339")
 	)
 	(junction
+		(at 72.39 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "becb6c0d-d667-42fc-b1e2-6428941eda1a")
+	)
+	(junction
 		(at 331.47 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5910,6 +5916,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c32711ca-1626-47bd-80cf-dd671e5a4e7c")
+	)
+	(junction
+		(at 91.44 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c4ff6e6a-9e14-409b-b0aa-e4c6379396bb")
 	)
 	(junction
 		(at 132.08 264.16)
@@ -5988,6 +6000,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dfb866ea-89ca-4571-a328-b6792a2684cf")
+	)
+	(junction
+		(at 44.45 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4425222-102a-4598-829c-858592da3df7")
 	)
 	(junction
 		(at 154.94 152.4)
@@ -6094,6 +6112,16 @@
 			(type default)
 		)
 		(uuid "0250bf9e-eb3a-4621-82d6-9c507ec0e4af")
+	)
+	(wire
+		(pts
+			(xy 44.45 36.83) (xy 44.45 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03078eb6-9e97-4734-b6be-fe0c3e02800b")
 	)
 	(wire
 		(pts
@@ -6234,16 +6262,6 @@
 			(type default)
 		)
 		(uuid "0e33d274-5774-401c-bf45-b72c014ce9f6")
-	)
-	(wire
-		(pts
-			(xy 100.33 46.99) (xy 118.11 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f3ca909-7547-43a5-818c-1acfd4a75254")
 	)
 	(wire
 		(pts
@@ -6537,7 +6555,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 46.99) (xy 77.47 46.99)
+			(xy 44.45 46.99) (xy 72.39 46.99)
 		)
 		(stroke
 			(width 0)
@@ -6557,7 +6575,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 35.56) (xy 43.18 35.56)
+			(xy 43.18 39.37) (xy 57.15 39.37)
 		)
 		(stroke
 			(width 0)
@@ -6627,7 +6645,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 46.99) (xy 100.33 46.99)
+			(xy 88.9 46.99) (xy 91.44 46.99)
 		)
 		(stroke
 			(width 0)
@@ -6817,6 +6835,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 46.99) (xy 118.11 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f57009b-176c-4656-ac23-451b7135c0dd")
+	)
+	(wire
+		(pts
 			(xy 118.11 127) (xy 118.11 130.81)
 		)
 		(stroke
@@ -6857,16 +6885,6 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 39.37) (xy 124.46 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "531c4f16-60dc-4978-9416-eaa131056bf0")
-	)
-	(wire
-		(pts
 			(xy 168.91 254) (xy 177.8 254)
 		)
 		(stroke
@@ -6884,6 +6902,16 @@
 			(type default)
 		)
 		(uuid "589ae967-8658-400a-a71a-32afe6fd5c5d")
+	)
+	(wire
+		(pts
+			(xy 57.15 31.75) (xy 57.15 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58f3944b-caee-429a-91d9-f0c0a7c61f23")
 	)
 	(wire
 		(pts
@@ -7004,16 +7032,6 @@
 			(type default)
 		)
 		(uuid "662612b9-01c0-4cae-9077-21de608d13fa")
-	)
-	(wire
-		(pts
-			(xy 88.9 46.99) (xy 91.44 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67f9e12d-2376-4f6f-a3e0-7dc48785384a")
 	)
 	(wire
 		(pts
@@ -7487,6 +7505,16 @@
 	)
 	(wire
 		(pts
+			(xy 72.39 46.99) (xy 77.47 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a13a5cb0-e740-4473-9c5d-37ea22d9326e")
+	)
+	(wire
+		(pts
 			(xy 267.97 45.72) (xy 267.97 46.99)
 		)
 		(stroke
@@ -7494,6 +7522,16 @@
 			(type default)
 		)
 		(uuid "a1475f27-3674-49b4-a4d5-e8bfaed44c75")
+	)
+	(wire
+		(pts
+			(xy 100.33 39.37) (xy 124.46 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a17fb6b6-43d8-4202-86b6-69fe5f8a3ef3")
 	)
 	(wire
 		(pts
@@ -7524,16 +7562,6 @@
 			(type default)
 		)
 		(uuid "a48bac53-abc3-4087-8fcc-d8e0f97d1fca")
-	)
-	(wire
-		(pts
-			(xy 46.99 39.37) (xy 59.69 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a54555f9-0adf-4cfb-afea-1776a7771b72")
 	)
 	(wire
 		(pts
@@ -7767,6 +7795,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 39.37) (xy 59.69 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbe22499-b292-44fa-8b45-53690dcd304a")
+	)
+	(wire
+		(pts
 			(xy 322.58 166.37) (xy 317.5 166.37)
 		)
 		(stroke
@@ -7854,6 +7892,16 @@
 			(type default)
 		)
 		(uuid "cc78e8cf-c122-47d2-adda-573c4f1ac8ec")
+	)
+	(wire
+		(pts
+			(xy 72.39 31.75) (xy 72.39 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce4ad583-9ecf-4fb1-a7fe-0076628bf65f")
 	)
 	(wire
 		(pts
@@ -8187,16 +8235,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 35.56) (xy 43.18 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f32263f2-4e8d-44da-bb75-0decc98699ca")
-	)
-	(wire
-		(pts
 			(xy 101.6 138.43) (xy 101.6 134.62)
 		)
 		(stroke
@@ -8214,6 +8252,16 @@
 			(type default)
 		)
 		(uuid "f4126011-b239-4eea-8f36-e2ee632419dd")
+	)
+	(wire
+		(pts
+			(xy 91.44 46.99) (xy 100.33 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f65687e5-76b3-477c-9270-e0e279b4b1bd")
 	)
 	(wire
 		(pts
@@ -8296,17 +8344,17 @@
 		(uuid "fea20a73-80b1-420d-b3e5-d9086ea7d589")
 	)
 	(label "BATT_IN-"
-		(at 46.99 39.37 0)
+		(at 44.45 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "0a55a56e-6039-4e05-ac9a-03dff1860899")
+		(uuid "038211b6-6ae6-4c75-b19f-9f7e902502d5")
 	)
 	(label "BATT_IN+"
-		(at 46.99 35.56 0)
+		(at 44.45 36.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17925,7 +17973,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 100.33 43.18 90)
+		(at 100.33 43.18 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17943,7 +17991,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "BZT52C10"
@@ -17954,7 +18002,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
@@ -18502,6 +18550,96 @@
 			(project "RecoveryModule"
 				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/b6b72f04-29c7-469e-8041-4fbed201ed61"
 					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 68.58 31.75 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b16a63cd-46f3-4d5a-88a8-5defd8b406e9")
+		(property "Reference" "D19"
+			(at 77.216 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BATT_IN"
+			(at 77.216 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 68.58 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 68.58 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 68.58 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d1a52e2-079f-40bb-9dfb-0a913d7f2232")
+		)
+		(pin "2"
+			(uuid "5f903be8-93b9-45fc-8ae0-3bf1b2d0469c")
+		)
+		(instances
+			(project "RecoveryModule"
+				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/b6b72f04-29c7-469e-8041-4fbed201ed61"
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -19600,7 +19738,7 @@
 			)
 		)
 		(property "Value" "MINISMDC200F/16-2"
-			(at 64.008 41.656 90)
+			(at 56.642 41.656 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21800,6 +21938,103 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:AO3401A")
+		(at 91.44 41.91 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dcc5d35e-0f0e-45a2-8403-b8746623bfe7")
+		(property "Reference" "Q6"
+			(at 91.44 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AO3401A"
+			(at 91.44 35.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 93.345 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+			(at 95.25 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+			(at 91.44 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "C15127"
+			(at 91.44 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9577c8f-d6f9-4534-affd-ff116e5826f5")
+		)
+		(pin "2"
+			(uuid "06346cd9-54aa-4011-b985-06934dbb7d17")
+		)
+		(pin "3"
+			(uuid "b7f89452-838e-4f4a-848a-c297d7d8868b")
+		)
+		(instances
+			(project "RecoveryModule"
+				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/b6b72f04-29c7-469e-8041-4fbed201ed61"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 331.47 45.72 270)
 		(unit 1)
@@ -22229,8 +22464,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:BSS84")
-		(at 91.44 41.91 90)
+		(lib_id "power:GND")
+		(at 91.44 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22238,55 +22473,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e4b22837-3ea9-433e-a5a0-05e802408edf")
-		(property "Reference" "Q6"
-			(at 91.44 33.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BSS84"
-			(at 91.44 35.56 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 93.345 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://assets.nexperia.com/documents/data-sheet/BSS84.pdf"
-			(at 95.25 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "-0.13A Id, -50V Vds, P-Channel MOSFET, SOT-23"
-			(at 91.44 41.91 0)
+		(uuid "e649f5fd-95a4-4f6b-810a-c611db6278a5")
+		(property "Reference" "#PWR087"
+			(at 91.44 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22296,8 +22485,18 @@
 				)
 			)
 		)
-		(property "JLCPCB" "C82079"
-			(at 91.44 41.91 90)
+		(property "Value" "GND"
+			(at 91.44 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22307,8 +22506,8 @@
 				)
 			)
 		)
-		(property "DATASHEET_URL" ""
-			(at 91.44 41.91 90)
+		(property "Datasheet" ""
+			(at 91.44 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22318,8 +22517,8 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" ""
-			(at 91.44 41.91 90)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 91.44 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22328,53 +22527,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "MPN" ""
-			(at 91.44 41.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" ""
-			(at 91.44 41.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SOURCE_URL" ""
-			(at 91.44 41.91 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "7cd7d852-693e-4024-86f1-ce2fc0dddad6")
-		)
-		(pin "2"
-			(uuid "9290d4b7-d681-442b-b7cc-c137ffba036e")
 		)
 		(pin "1"
-			(uuid "f6caae5e-8609-4764-a3ba-f0e2bbd83fdf")
+			(uuid "32acb498-c293-46b9-b1f6-6dc9f079e9eb")
 		)
 		(instances
 			(project "RecoveryModule"
 				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/b6b72f04-29c7-469e-8041-4fbed201ed61"
-					(reference "Q6")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -23282,6 +23442,85 @@
 			(project "RecoveryModule"
 				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/b6b72f04-29c7-469e-8041-4fbed201ed61"
 					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 60.96 31.75 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3f8b62e-1e38-494a-aafe-2f839e652c24")
+		(property "Reference" "R50"
+			(at 60.96 26.924 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 60.96 29.464 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 60.96 33.528 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 60.96 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "821e53fb-e84b-4462-b1d8-044b90604424")
+		)
+		(pin "2"
+			(uuid "b68ca569-f6ac-45b4-9726-1b856c6446d7")
+		)
+		(instances
+			(project "RecoveryModule"
+				(path "/f5559905-3d14-4f45-bf0c-f0a694ff610f/b6b72f04-29c7-469e-8041-4fbed201ed61"
+					(reference "R50")
 					(unit 1)
 				)
 			)
