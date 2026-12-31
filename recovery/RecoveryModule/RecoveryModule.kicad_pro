@@ -685,7 +685,7 @@
           "show": false
         }
       ],
-      "filter_string": "u19",
+      "filter_string": "c4",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
