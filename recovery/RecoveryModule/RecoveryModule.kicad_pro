@@ -553,7 +553,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "",
+    "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -749,7 +749,7 @@
         "uuid": "f5559905-3d14-4f45-bf0c-f0a694ff610f"
       }
     ],
-    "used_designators": "Q6,R50,#PWR87,D19",
+    "used_designators": "Q6,R32,R50,#PWR87,D6,D8,D19",
     "variants": []
   },
   "sheets": [
