@@ -213,8 +213,7 @@
         0.0,
         0.2,
         0.5,
-        1.0,
-        1.5
+        1.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -599,7 +598,7 @@
           "group_by": true,
           "label": "DNP",
           "name": "${DNP}",
-          "show": false
+          "show": true
         },
         {
           "group_by": true,
@@ -708,9 +707,21 @@
           "label": "DATASHEET_URL",
           "name": "DATASHEET_URL",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S3.3",
+          "name": "KLC_S3.3",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S4.1",
+          "name": "KLC_S4.1",
+          "show": false
         }
       ],
-      "filter_string": "c4",
+      "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
@@ -758,7 +769,7 @@
         "uuid": "f5559905-3d14-4f45-bf0c-f0a694ff610f"
       }
     ],
-    "used_designators": "C1-52,U1-19,#PWR1-83,D1-18,R1-48,#FLG1-3,BZ1-2,FB1,F1,J1-7,L1,Q1-6,SW1-2,TP1-10,Y1",
+    "used_designators": "Y1-2,Q1,Q6-10,R32,R50-51,#FLG2-3,#PWR49,#PWR61,#PWR64,#PWR87-88,D6,D8,D19,C56-60,NT1-2,TP3",
     "variants": []
   },
   "sheets": [

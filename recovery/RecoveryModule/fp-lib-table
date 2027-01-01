@@ -9,4 +9,5 @@
 	(lib (name "swd-conn") (type "KiCad") (uri "${KIPRJMOD}/footprints/swd-conn") (options "") (descr ""))
 	(lib (name "GPS_6P_CONN") (type "KiCad") (uri "${KIPRJMOD}/footprints/GPS_6P_CONN") (options "") (descr ""))
 	(lib (name "board_modules") (type "KiCad") (uri "${KIPRJMOD}/board_modules.pretty") (options "") (descr ""))
+	(lib (name "LM66200DRLR") (type "KiCad") (uri "${KIPRJMOD}/footprints/LM66200DRLR") (options "") (descr ""))
 )
